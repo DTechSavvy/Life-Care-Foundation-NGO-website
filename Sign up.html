@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - Life Care Foundations</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen">
+    
+    <div class="bg-white p-8 rounded-lg shadow-md w-full max-w-sm">
+        <!-- Modified Title -->
+        <h2 class="text-2xl font-bold text-center text-gray-800">Welcome to Life Care Foundations</h2>
+        <p class="text-center text-gray-600 text-sm mt-1 italic">"Empowering lives, one step at a time."</p>
+
+        <!-- Signup Form -->
+        <form method="POST" action="/signup" class="mt-6">
+            <div class="mb-4">
+                <label for="email" class="block text-gray-700">Email</label>
+                <input type="email" id="email" name="email" required 
+                    class="mt-1 block w-full border border-gray-300 rounded-md p-2 focus:outline-none focus:ring focus:ring-blue-500" 
+                    placeholder="Enter your email">
+            </div>
+            <div class="mb-6">
+                <label for="password" class="block text-gray-700">Password</label>
+                <input type="password" id="password" name="password" required 
+                    class="mt-1 block w-full border border-gray-300 rounded-md p-2 focus:outline-none focus:ring focus:ring-blue-500" 
+                    placeholder="Create a password">
+            </div>
+
+            <!-- Sign Up Button -->
+            <button type="submit" 
+                class="w-full bg-green-500 text-white py-2 rounded hover:bg-green-600 transition duration-200">
+                Sign Up
+            </button>
+        </form>
+
+        <!-- Or Separator -->
+        <div class="relative mt-4">
+            <div class="absolute inset-0 flex items-center">
+                <div class="w-full border-t border-gray-300"></div>
+            </div>
+            <div class="relative flex justify-center text-sm">
+                <span class="bg-white px-2 text-gray-600">Or</span>
+            </div>
+        </div>
+
+        <!-- Continue with Google Button (Fixed) -->
+        <div class="mt-4 flex justify-center">
+            <a href="#" onclick="handleGoogleLogin()"
+                class="flex items-center bg-white border border-gray-300 text-gray-700 px-4 py-2 rounded shadow-md hover:bg-gray-100 transition duration-200 w-full justify-center">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 mr-2" viewBox="0 0 48 48">
+                    <path fill="#FFC107" d="M43.611,20.083H42V20H24v8h11.303c-1.649,4.657-6.08,8-11.303,8c-6.627,0-12-5.373-12-12c0-6.627,5.373-12,12-12c3.059,0,5.842,1.154,7.961,3.039l5.657-5.657C34.046,6.053,29.268,4,24,4C12.955,4,4,12.955,4,24c0,11.045,8.955,20,20,20c11.045,0,20-8.955,20-20C44,22.659,43.862,21.35,43.611,20.083z"></path>
+                    <path fill="#FF3D00" d="M6.306,14.691l6.571,4.819C14.655,15.108,18.961,12,24,12c3.059,0,5.842,1.154,7.961,3.039l5.657-5.657C34.046,6.053,29.268,4,24,4C16.318,4,9.656,8.337,6.306,14.691z"></path>
+                    <path fill="#4CAF50" d="M24,44c5.166,0,9.86-1.977,13.409-5.192l-6.19-5.238C29.211,35.091,26.715,36,24,36c-5.202,0-9.619-3.317-11.283-7.946l-6.522,5.025C9.505,39.556,16.227,44,24,44z"></path>
+                    <path fill="#1976D2" d="M43.611,20.083H42V20H24v8h11.303c-0.792,2.237-2.231,4.166-4.087,5.571c0.001-0.001,0.002-0.001,0.003-0.002l6.19,5.238C36.971,39.205,44,34,44,24C44,22.659,43.862,21.35,43.611,20.083z"></path>
+                </svg>
+                Continue with Google
+            </a>
+        </div>
+
+        <!-- Login Link -->
+        <div class="text-center mt-4">
+            <p class="text-gray-600">Already have an account? 
+                <a href="Login.html" class="text-blue-500 hover:underline">Login</a>
+            </p>
+        </div>
+    </div>
+
+    <!-- Google Sign-In JavaScript -->
+    <script>
+        function handleCredentialResponse(response) {
+    console.log("Google User Token:", response.credential);
+    window.location.href = "/google-login-success"; // Redirect user after login
+}
+
+// Initialize Google Sign-In
+window.onload = function() {
+    google.accounts.id.initialize({
+        client_id: "YOUR_GOOGLE_CLIENT_ID",
+        callback: handleCredentialResponse
+    });
+    google.accounts.id.renderButton(
+        document.querySelector(".g_id_signin"),
+        { theme: "outline", size: "large" } // Adjust button style here
+    );
+};
+
+    </script>
+
+</body>
+</html>

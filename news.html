@@ -3,334 +3,554 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NGO News & Stories</title>
-    <link rel="stylesheet" href="/news.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-  
+    <title>News &amp; Impact Stories | Life Care Foundation</title>
+    <link rel="stylesheet" href="css/news.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 <body>
-    <!-- Header Section -->
+    <!-- Header -->
     <header>
         <nav>
-            <div class="logo">
-                <h1>NGO News</h1>
-            </div>
-            <ul class="nav-links">
+            <a href="index.html" class="logo">
+                <img src="images/gallery/logo-removebg.png" alt="Life Care Foundation Logo" />
+            </a>
+            <ul class="nav-links" id="navLinks">
                 <li><a href="index.html">Home</a></li>
-                <li><a href="#stories">Inspiring Stories</a></li>
-                <li><a href="#events">Events</a></li>
-                <li><a href="#quotes">Quotes</a></li>
+                <li><a href="features.html">Features</a></li>
+                <li><a href="news.html" class="active">News</a></li>
+                <li><a href="volunteeringpage.html">Volunteer</a></li>
+                <li><a href="About us.html">About Us</a></li>
+                <li><a href="contact us.html">Contact Us</a></li>
+                <li><a href="donationpage.html" class="nav-cta"><i class="fas fa-heart"></i> Donate Now</a></li>
             </ul>
-            <div class="burger">
+            <button type="button" class="burger" aria-label="Toggle navigation">
                 <div class="line1"></div>
                 <div class="line2"></div>
                 <div class="line3"></div>
-            </div>
+            </button>
         </nav>
     </header>
 
- 
+    <!-- Editorial Hero -->
+    <section class="news-hero">
+        <div class="hero-inner">
+            <div>
+                <span class="hero-kicker"><i class="fas fa-newspaper"></i> Life Care Newsroom</span>
+                <h1>Stories of Hope, Field Dispatches &amp; Community Milestones</h1>
+                <p>Follow verified updates from our classrooms, rural medical camps, solar water projects, and volunteer drives across India.</p>
+            </div>
+            <div class="hero-stats">
+                <div class="hero-stat-box">
+                    <strong>50+</strong>
+                    <span>Learning Hubs</span>
+                </div>
+                <div class="hero-stat-box">
+                    <strong>200+</strong>
+                    <span>Villages Reached</span>
+                </div>
+                <div class="hero-stat-box">
+                    <strong>10K+</strong>
+                    <span>Active Volunteers</span>
+                </div>
+            </div>
+        </div>
+    </section>
 
-    <!-- News Feed Section -->
-    <section id="news" class="news-section">
-        <h2>Latest NGO News</h2>
-        <div class="news-grid">
-            <article class="news-card">
-                <img src="/images/News/news1.jpg" alt="NGO News">
-                <div class="news-content">
-                    <h3>Global Initiative Launches New Education Program</h3>
-                    <p class="date">March 15, 2024</p>
-                    <p class="preview-text">Our organization has launched a new education initiative aimed at providing quality education to underprivileged children...</p>
-                    <div class="full-content">
-                        <p>Our organization has launched a groundbreaking education initiative that aims to revolutionize learning opportunities for underprivileged children across multiple regions. This comprehensive program includes:</p>
-                        <ul>
-                            <li>State-of-the-art learning facilities in 50 remote locations</li>
-                            <li>Digital learning tools and resources for 10,000+ students</li>
-                            <li>Specialized training programs for 500 teachers</li>
-                            <li>Partnership with leading educational institutions</li>
-                        </ul>
-                        <p>The initiative has already shown promising results, with a 40% improvement in literacy rates among participating communities.</p>
-                        <div class="article-images">
-                            <img src="/images/News/news11.jpg" alt="Education Program">
-                            <img src="/images/News/news12.jpg" alt="Teaching">
-                        </div>
-                    </div>
-                    <button class="read-more-btn">Read More</button>
+    <!-- Featured Lead Story -->
+    <div class="page-wrap">
+        <article class="featured-story news-card" data-category="education">
+            <div class="featured-media">
+                <img src="images/hd/edu-program.jpg" alt="Project Digital Udaan Classroom">
+                <span class="featured-badge">Featured Dispatch</span>
+            </div>
+            <div class="featured-body">
+                <div class="article-meta">
+                    <span class="cat-pill">Education</span>
+                    <span><i class="far fa-calendar"></i> November 18, 2026</span>
+                    <span><i class="far fa-clock"></i> 4 min read</span>
                 </div>
-            </article>
-            <article class="news-card">
-                <img src="/images/News/news2.jpg" alt="NGO News">
-                <div class="news-content">
-                    <h3>Volunteer Program Reaches New Milestone</h3>
-                    <p class="date">March 14, 2024</p>
-                    <p class="preview-text">Our volunteer program has successfully reached 10,000 active volunteers worldwide...</p>
-                    <div class="full-content">
-                        <p>In a remarkable achievement, our global volunteer network has expanded to include over 10,000 active members across 50 countries. Key highlights include:</p>
-                        <ul>
-                            <li>Completion of 1,000+ community projects</li>
-                            <li>Over 100,000 hours of community service</li>
-                            <li>Impact on 1 million+ lives worldwide</li>
-                            <li>Innovative virtual volunteering programs</li>
-                        </ul>
-                        <p>This milestone represents a significant step forward in our mission to create positive change globally.</p>
-                        <div class="article-images">
-                            <img src="/images/News/news21.jpg" alt="Community Service">
-                            <img src="/images/News/news22.jpg" alt="Volunteering">
-                        </div>
-                    </div>
-                    <button class="read-more-btn">Read More</button>
+                <h2>Project Digital Udaan Expands Smart Classrooms to 50 Rural Schools</h2>
+                <p class="preview-text">Our flagship rural literacy initiative now connects more than 10,400 first-generation learners with solar-powered digital tablets, trained local educators, and bilingual STEM workbooks.</p>
+                <div class="full-content">
+                    <p>Life Care Foundation has officially completed Phase II of Project Digital Udaan, bringing interactive solar-powered learning tools to 50 government and community schools across Maharashtra and neighboring districts.</p>
+                    <ul>
+                        <li>10,400+ students actively using bilingual math and reading modules</li>
+                        <li>500+ community teachers trained in activity-based digital instruction</li>
+                        <li>40% measurable lift in reading fluency after two academic terms</li>
+                        <li>100% solar backup ensuring uninterrupted classes in off-grid hamlets</li>
+                    </ul>
+                    <p>With support from community donors and local educators, Phase III aims to reach 30 additional tribal and coastal schools by mid-2027.</p>
                 </div>
-            </article>
-            <article class="news-card">
-                <img src="/images/News/news3.jpg" alt="NGO News">
-                <div class="news-content">
-                    <h3>Community Development Project Success</h3>
-                    <p class="date">March 13, 2024</p>
-                    <p class="preview-text">Recent community development projects have shown remarkable progress in rural areas...</p>
-                    <div class="full-content">
-                        <p>Our community development initiatives have transformed rural communities through sustainable projects:</p>
-                        <ul>
-                            <li>Installation of solar power in 20 villages</li>
-                            <li>Creation of sustainable farming practices</li>
-                            <li>Implementation of water conservation systems</li>
-                            <li>Development of local entrepreneurship programs</li>
-                        </ul>
-                        <p>These projects have led to a 60% increase in household income and improved living standards.</p>
-                        <div class="article-images">
-                            <img src="/images/News/news31.jpg" alt="Rural Development">
-                            <img src="/images/News/news32.jpg" alt="Sustainable Farming">
-                        </div>
-                    </div>
-                    <button class="read-more-btn">Read More</button>
+                <button type="button" class="read-more-btn">Read Full Dispatch <i class="fas fa-arrow-right"></i></button>
+            </div>
+        </article>
+    </div>
+
+    <!-- Main News Feed -->
+    <section id="news" class="section-block">
+        <div class="page-wrap">
+            <div class="section-header">
+                <div>
+                    <span class="section-kicker">Latest Updates</span>
+                    <h2>Field News &amp; Announcements</h2>
                 </div>
-            </article>
+                <p>Filter dispatches by focus area or search for a specific initiative.</p>
+            </div>
+
+            <div class="news-toolbar">
+                <div class="filter-pills">
+                    <button type="button" class="filter-btn active" data-filter="all">All Stories</button>
+                    <button type="button" class="filter-btn" data-filter="education">Education</button>
+                    <button type="button" class="filter-btn" data-filter="community">Community</button>
+                    <button type="button" class="filter-btn" data-filter="healthcare">Healthcare</button>
+                    <button type="button" class="filter-btn" data-filter="environment">Clean Water</button>
+                </div>
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="newsSearch" placeholder="Search news articles...">
+                </div>
+            </div>
+
+            <div class="news-grid" id="newsGrid">
+                <!-- Article 1 -->
+                <article class="news-card" data-category="community">
+                    <div class="news-thumb">
+                        <img src="images/hd/volunteer-milestone.jpg" alt="10,000 Volunteers Milestone">
+                    </div>
+                    <div class="news-content">
+                        <div class="article-meta">
+                            <span class="cat-pill">Community</span>
+                            <span class="date">Nov 04, 2026</span>
+                        </div>
+                        <h3>Volunteer Network Crosses 10,000 Active Changemakers</h3>
+                        <p class="preview-text">Student chapters, doctors, engineers, and local mentors came together to complete over 120,000 hours of documented community service this year.</p>
+                        <div class="full-content">
+                            <p>In a landmark moment for Life Care Foundation, our nationwide volunteer network has surpassed 10,000 active members across 14 states.</p>
+                            <ul>
+                                <li>1,000+ grassroots drives completed in education, health, and nutrition</li>
+                                <li>Over 120,000 volunteer hours contributed across urban and rural hubs</li>
+                                <li>Weekend orientation cohorts running monthly for new youth volunteers</li>
+                            </ul>
+                            <p>Volunteers remain the heartbeat of our mission, bridging resources directly to families who need them most.</p>
+                        </div>
+                        <button type="button" class="read-more-btn">Read More <i class="fas fa-arrow-right"></i></button>
+                    </div>
+                </article>
+
+                <!-- Article 2 -->
+                <article class="news-card" data-category="environment">
+                    <div class="news-thumb">
+                        <img src="images/hd/solar-village.jpg" alt="Solar Water & Green Villages">
+                    </div>
+                    <div class="news-content">
+                        <div class="article-meta">
+                            <span class="cat-pill">Clean Water</span>
+                            <span class="date">Oct 21, 2026</span>
+                        </div>
+                        <h3>20 Drought-Prone Villages Transition to Solar Water &amp; Farming</h3>
+                        <p class="preview-text">Community-managed solar micro-grids and rainwater harvesting have boosted crop yields and provided safe drinking water year-round.</p>
+                        <div class="full-content">
+                            <p>Our rural sustainability initiative has transformed 20 off-grid villages through clean energy and water conservation engineering:</p>
+                            <ul>
+                                <li>42 solar-powered community water filtration kiosks operational at 99.4% uptime</li>
+                                <li>Drip-irrigation &amp; organic farming workshops supporting 480 smallholder families</li>
+                                <li>60% average increase in household agricultural income over 18 months</li>
+                            </ul>
+                            <p>Village water committees oversee daily testing and maintenance, ensuring lasting local ownership.</p>
+                        </div>
+                        <button type="button" class="read-more-btn">Read More <i class="fas fa-arrow-right"></i></button>
+                    </div>
+                </article>
+
+                <!-- Article 3 -->
+                <article class="news-card" data-category="community">
+                    <div class="news-thumb">
+                        <img src="images/hd/food-security.jpg" alt="Community Kitchen Meal Drive">
+                    </div>
+                    <div class="news-content">
+                        <div class="article-meta">
+                            <span class="cat-pill">Community</span>
+                            <span class="date">Oct 09, 2026</span>
+                        </div>
+                        <h3>Annapurna Kitchens Serve 250,000th Nutritious Meal</h3>
+                        <p class="preview-text">Our volunteer-run community kitchens reached a quarter-million fresh meals served to school children, daily-wage families, and seniors.</p>
+                        <div class="full-content">
+                            <p>Launched to combat classroom hunger and seasonal food insecurity, the Annapurna Kitchen network now operates across six municipal and rural clusters.</p>
+                            <ul>
+                                <li>Locally sourced grains, lentils, and seasonal vegetables cooked fresh daily</li>
+                                <li>18% improvement in primary school attendance at partner campuses</li>
+                                <li>Zero-waste composting program turning kitchen scraps into farm fertilizer</li>
+                            </ul>
+                            <p>Just ₹500 provides 10 days of warm, balanced meals for a growing child.</p>
+                        </div>
+                        <button type="button" class="read-more-btn">Read More <i class="fas fa-arrow-right"></i></button>
+                    </div>
+                </article>
+
+                <!-- Article 4 -->
+                <article class="news-card" data-category="healthcare">
+                    <div class="news-thumb">
+                        <img src="images/hd/disaster-relief.jpg" alt="Mobile Medical & Relief Camp">
+                    </div>
+                    <div class="news-content">
+                        <div class="article-meta">
+                            <span class="cat-pill">Healthcare</span>
+                            <span class="date">Sep 27, 2026</span>
+                        </div>
+                        <h3>Mobile Health Vans Complete 18,500 Rural Screenings</h3>
+                        <p class="preview-text">Equipped with portable diagnostics and essential pharmacies, our mobile medical units reached remote tribal hamlets across Raigad and Palghar.</p>
+                        <div class="full-content">
+                            <p>Access to timely primary healthcare shouldn't depend on distance. Our mobile medical vans deliver preventive screenings right to village squares.</p>
+                            <ul>
+                                <li>18,500+ patients screened for anemia, hypertension, diabetes, and vision loss</li>
+                                <li>1,400+ prescription eyeglasses distributed free of cost to students and elders</li>
+                                <li>Dedicated maternal nutrition counseling and prenatal checkups every week</li>
+                            </ul>
+                        </div>
+                        <button type="button" class="read-more-btn">Read More <i class="fas fa-arrow-right"></i></button>
+                    </div>
+                </article>
+
+                <!-- Article 5 -->
+                <article class="news-card" data-category="education">
+                    <div class="news-thumb">
+                        <img src="images/hd/orphan-support.jpg" alt="Creative Youth Learning Center">
+                    </div>
+                    <div class="news-content">
+                        <div class="article-meta">
+                            <span class="cat-pill">Education</span>
+                            <span class="date">Sep 12, 2026</span>
+                        </div>
+                        <h3>After-School Arts &amp; Mentorship Centers Open in 12 Neighborhoods</h3>
+                        <p class="preview-text">New safe learning spaces combine homework coaching, storytelling, and creative arts for children from migrant and low-income households.</p>
+                        <div class="full-content">
+                            <p>Beyond textbooks, children thrive when given safe spaces to explore curiosity, build confidence, and receive consistent mentorship.</p>
+                            <ul>
+                                <li>12 neighborhood centers hosting 900+ children every weekday afternoon</li>
+                                <li>Libraries stocked with 4,500+ illustrated storybooks in Hindi, Marathi, and English</li>
+                                <li>Weekly parent-mentor check-ins to prevent early school dropouts</li>
+                            </ul>
+                        </div>
+                        <button type="button" class="read-more-btn">Read More <i class="fas fa-arrow-right"></i></button>
+                    </div>
+                </article>
+
+                <!-- Article 6 -->
+                <article class="news-card" data-category="community">
+                    <div class="news-thumb">
+                        <img src="images/hd/women-empowerment.jpg" alt="Women Cooperative Workshop">
+                    </div>
+                    <div class="news-content">
+                        <div class="article-meta">
+                            <span class="cat-pill">Community</span>
+                            <span class="date">Aug 29, 2026</span>
+                        </div>
+                        <h3>650 Rural Women Launch Cooperative Enterprises With Zero-Debt Grants</h3>
+                        <p class="preview-text">Vocational tailoring, eco-packaging, and digital marketplace training help women artisans triple household earnings sustainably.</p>
+                        <div class="full-content">
+                            <p>Project Swavalamban equips rural women with modern sewing equipment, quality-control coaching, and direct urban retail buyers.</p>
+                            <ul>
+                                <li>650+ women certified across 18 self-managed cooperative clusters</li>
+                                <li>3.2x average household income growth within the first 12 months</li>
+                                <li>Reinvested cooperative profits funding daughters' college scholarships</li>
+                            </ul>
+                        </div>
+                        <button type="button" class="read-more-btn">Read More <i class="fas fa-arrow-right"></i></button>
+                    </div>
+                </article>
+            </div>
+
+            <div class="empty-state" id="newsEmpty">
+                No news articles matched your filter or search. Try selecting <strong>All Stories</strong>.
+            </div>
         </div>
     </section>
 
     <!-- Inspiring Stories Section -->
-    <section id="stories" class="stories-section">
-        <h2>Inspiring Stories</h2>
-        <div class="stories-container">
-            <article class="story-card">
-                <div class="story-preview">
-                    <img src="/images/News/inspiring1.jpg" alt="Success Story">
-                    <div class="story-content">
-                        <h3>Sarah's Journey: From Village to CEO</h3>
-                        <p class="story-date">March 2024</p>
-                        <p class="preview-text">From a small village girl to a successful entrepreneur, Sarah's story inspires hope...</p>
-                        <button class="story-read-more">Read Full Story</button>
-                    </div>
+    <section id="stories" class="section-block stories-band">
+        <div class="page-wrap">
+            <div class="section-header">
+                <div>
+                    <span class="section-kicker">Voices From the Ground</span>
+                    <h2>Inspiring Human Stories</h2>
                 </div>
-                <div class="story-full">
-                    <div class="story-header">
-                        <h2>Sarah's Journey: From Village to CEO</h2>
-                        <span class="story-location">Location: Rural Maharashtra, India</span>
-                    </div>
-                    <div class="story-gallery">
-                        <img src="/images/News/inspiring11.jpg" alt="Sarah's Village">
-                        <img src="/images/News/inspiring12.jpg" alt="Sarah Today">
-                    </div>
-                    <div class="story-details">
-                        <h3>The Beginning</h3>
-                        <p>Growing up in a remote village with limited resources, Sarah faced numerous challenges in pursuing her dreams...</p>
-                        
-                        <h3>The Transformation</h3>
-                        <p>Through our NGO's education and entrepreneurship program, Sarah received:</p>
-                        <ul>
-                            <li>Quality education and vocational training</li>
-                            <li>Business management skills</li>
-                            <li>Mentorship from industry experts</li>
-                            <li>Initial seed funding for her business</li>
-                        </ul>
-                        
-                        <h3>Impact & Achievement</h3>
-                        <p>Today, Sarah runs a successful textile business that:</p>
-                        <ul>
-                            <li>Employs 30+ women from her village</li>
-                            <li>Exports products to 5 countries</li>
-                            <li>Provides vocational training to young girls</li>
-                        </ul>
-                        
-                        <blockquote class="story-quote">
-                            "Education and support from the NGO gave me wings to fly. Now I'm helping other women soar."
-                            <cite>- Sarah</cite>
-                        </blockquote>
-                    </div>
-                </div>
-            </article>
+                <p>Real journeys of resilience made possible by education, mentorship, and community solidarity.</p>
+            </div>
 
-            <article class="story-card">
-                <div class="story-preview">
-                    <img src="/images/News/inspiring2.jpg" alt="Environmental Activist">
-                    <div class="story-content">
-                        <h3>Rahul's Green Revolution</h3>
-                        <p class="story-date">March 2024</p>
-                        <p class="preview-text">A young environmentalist's journey to transform his city's green spaces...</p>
-                        <button class="story-read-more">Read Full Story</button>
-                    </div>
-                </div>
-            
-                <div class="story-full">
-                    <div class="story-header">
-                        <h2>Rahul's Green Revolution</h2>
-                        <span class="story-location">Location: Bangalore, India</span>
-                    </div>
-            
-                    <div class="story-gallery">
-                        <img src="/images/News/inspiring21.jpeg.jpg" alt="Before Transformation">
-                        <img src="/images/News/inspiring22.jpeg.jpg" alt="After Transformation">
-                    </div>
-            
-                    <div class="story-video">
-                        <div class="video-container">
-                            <iframe 
-                                width="560" 
-                                height="315" 
-                                src="https://www.youtube.com/embed/ufmwcmuZ8Eg" 
-                                title="Rahul's Green Revolution Documentary" 
-                                frameborder="0" 
-                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-                                allowfullscreen>
-                            </iframe>
+            <div class="stories-container">
+                <!-- Story 1 -->
+                <article class="story-card">
+                    <div class="story-preview">
+                        <img src="images/hd/women-empowerment.jpg" alt="Sarah's Textile Cooperative">
+                        <div class="story-content">
+                            <h3>Sarah's Journey: From Village Apprentice to Cooperative CEO</h3>
+                            <p class="story-date">Rural Maharashtra</p>
+                            <p class="preview-text">Starting with a single borrowed sewing machine, Sarah now leads a 35-woman textile enterprise exporting handloom goods nationwide.</p>
+                            <button type="button" class="story-read-more">Read Full Story <i class="fas fa-book-open"></i></button>
                         </div>
                     </div>
-            
-                    <div class="story-details">
-                        <h3>The Challenge</h3>
-                        <p>Growing up in a rapidly urbanizing city, Rahul witnessed the decline of green spaces and the impact on local biodiversity...</p>
-            
-                        <h3>The Initiative</h3>
-                        <p>With our NGO's support, Rahul launched a comprehensive urban greening program:</p>
-                        <ul>
-                            <li>Community tree-planting drives</li>
-                            <li>Urban rooftop gardens</li>
-                            <li>School environmental education programs</li>
-                            <li>Waste management initiatives</li>
-                        </ul>
-            
-                        <h3>Impact & Achievement</h3>
-                        <p>Rahul's efforts have resulted in:</p>
-                        <ul>
-                            <li>Planting of 10,000+ trees across the city</li>
-                            <li>Creation of 50 community gardens</li>
-                            <li>Training of 500+ young environmentalists</li>
-                            <li>Reduction in local temperature by 2°C</li>
-                        </ul>
-            
-                        <blockquote class="story-quote">
-                            "Every small action counts. Together, we can create a greener, healthier future for our cities."
-                            <cite>- Rahul</cite>
-                        </blockquote>
+                    <div class="story-full">
+                        <div class="story-header">
+                            <h2>Sarah's Journey: From Village Apprentice to Cooperative CEO</h2>
+                            <span class="story-location">Location: Raigad District, Maharashtra</span>
+                        </div>
+                        <img class="modal-hero-img" src="images/hd/women-empowerment.jpg" alt="Sarah's Workshop">
+                        <div class="story-details">
+                            <h3>The Beginning</h3>
+                            <p>Growing up in a small farming village with irregular monsoon harvests, Sarah had to pause her schooling at 16 to support her family.</p>
+                            <h3>The Transformation</h3>
+                            <p>Through Life Care Foundation's Swavalamban fellowship, she completed 6 months of industrial tailoring, design, and digital bookkeeping training—receiving seed equipment to launch a collective.</p>
+                            <ul>
+                                <li>Employs 35+ local women with guaranteed fair wages</li>
+                                <li>Supplies eco-friendly cotton totes and uniforms to 14 corporate partners</li>
+                                <li>Mentors teenage girls on financial independence every Saturday</li>
+                            </ul>
+                            <blockquote class="story-quote">
+                                "Education and support from Life Care Foundation gave me wings to fly. Now I'm helping 35 other women soar."
+                                <cite>— Sarah Patil, Founder, Sahyadri Women's Collective</cite>
+                            </blockquote>
+                        </div>
                     </div>
-                </div>
-            </article>
-            
-            <!-- Add similar structure for other stories -->
+                </article>
+
+                <!-- Story 2 -->
+                <article class="story-card">
+                    <div class="story-preview">
+                        <img src="images/hd/orphan-support.jpg" alt="Aarav Scholarship Journey">
+                        <div class="story-content">
+                            <h3>Aarav's Leap: How a Neighborhood Study Hub Sparked an Engineering Dream</h3>
+                            <p class="story-date">Navi Mumbai Cluster</p>
+                            <p class="preview-text">After losing his father early, 14-year-old Aarav discovered robotics and coding at our evening learning center—earning a state merit scholarship.</p>
+                            <button type="button" class="story-read-more">Read Full Story <i class="fas fa-book-open"></i></button>
+                        </div>
+                    </div>
+                    <div class="story-full">
+                        <div class="story-header">
+                            <h2>Aarav's Leap: From Evening Study Hub to Engineering Scholar</h2>
+                            <span class="story-location">Location: New Panvel, Navi Mumbai</span>
+                        </div>
+                        <img class="modal-hero-img" src="images/hd/orphan-support.jpg" alt="Youth Learning Center">
+                        <div class="story-details">
+                            <h3>Finding a Safe Space</h3>
+                            <p>Sharing a single room with four family members made evening study nearly impossible until Aarav joined Life Care's after-school hub.</p>
+                            <h3>Mentorship &amp; Curiosity</h3>
+                            <p>Volunteer engineers introduced him to foundational science kits and scholarship preparation, unlocking his passion for renewable energy.</p>
+                            <ul>
+                                <li>Scored 94.6% in his 10th board examinations</li>
+                                <li>Awarded a full multi-year STEM tuition scholarship</li>
+                                <li>Now tutors younger sixth-graders at the same center on weekends</li>
+                            </ul>
+                            <blockquote class="story-quote">
+                                "One quiet desk, a caring mentor, and a library card changed the entire direction of my life."
+                                <cite>— Aarav Deshmukh, Student Mentor</cite>
+                            </blockquote>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Story 3 -->
+                <article class="story-card">
+                    <div class="story-preview">
+                        <img src="images/hd/solar-village.jpg" alt="Sunita Solar Water Initiative">
+                        <div class="story-content">
+                            <h3>Sunita's Village: Ending a Two-Kilometer Daily Walk for Clean Water</h3>
+                            <p class="story-date">Palghar Water Belt</p>
+                            <p class="preview-text">As head of her village water committee, Sunita helped bring solar filtration right to the village square—freeing girls to attend school full-time.</p>
+                            <button type="button" class="story-read-more">Read Full Story <i class="fas fa-book-open"></i></button>
+                        </div>
+                    </div>
+                    <div class="story-full">
+                        <div class="story-header">
+                            <h2>Sunita's Village: Clean Water &amp; Girls Back in School</h2>
+                            <span class="story-location">Location: Palghar District, Maharashtra</span>
+                        </div>
+                        <img class="modal-hero-img" src="images/hd/solar-village.jpg" alt="Solar Water Village">
+                        <div class="story-details">
+                            <h3>Before the Project</h3>
+                            <p>For decades, women and young girls spent two hours every morning walking to fetch untreated well water, leading to frequent school absences.</p>
+                            <h3>Community Ownership</h3>
+                            <p>Partnering with Life Care Foundation engineers, Sunita's committee installed a 2,000-liter-per-day solar filtration kiosk maintained locally.</p>
+                            <ul>
+                                <li>98% reduction in seasonal waterborne clinic visits</li>
+                                <li>Girls' secondary school attendance climbed from 62% to 95%</li>
+                                <li>Reclaimed hours used for adult literacy and micro-farming</li>
+                            </ul>
+                            <blockquote class="story-quote">
+                                "Clean water didn't just bring health—it gave our daughters back their mornings and their classrooms."
+                                <cite>— Sunita Pawar, Water Committee Chair</cite>
+                            </blockquote>
+                        </div>
+                    </div>
+                </article>
+            </div>
         </div>
     </section>
 
-    <!-- Events Section -->
-    <section id="events" class="events-section">
-        <h2>Upcoming Events</h2>
-        <div class="events-grid">
-            <div class="event-card">
-                <div class="event-date">
-                    <span class="day">14</span>
-                    <span class="month">April</span>
+    <!-- Upcoming Events Section -->
+    <section id="events" class="section-block">
+        <div class="page-wrap">
+            <div class="section-header">
+                <div>
+                    <span class="section-kicker">Mark Your Calendar</span>
+                    <h2>Upcoming Community Events</h2>
                 </div>
-                <div class="event-details">
-                    <h3>Initial volunteering briefing </h3>
-                    <p>Join us for an introductory session to help volunteer get started on their journey of making a difference...</p>
-                    <a href="volunteeringpage.html"><button class="signup-btn">Sign Up</button> </a>
-                </div>
+                <p>Reserve your spot as a volunteer or guest at our upcoming 2027 workshops and field drives.</p>
             </div>
-            <div class="event-card">
-                <div class="event-date">
-                    <span class="day">20</span>
-                    <span class="month">May</span>
+
+            <div class="events-grid">
+                <div class="event-card">
+                    <div class="event-date">
+                        <span class="day">18</span>
+                        <span class="month">Jan</span>
+                    </div>
+                    <div class="event-details">
+                        <h3>Initial Volunteer Briefing</h3>
+                        <span class="event-loc"><i class="fas fa-map-marker-alt"></i> Navi Mumbai Community Hub • 09:00 AM</span>
+                        <p>Introductory orientation to match new volunteers with education, healthcare, and logistics field teams.</p>
+                        <a href="volunteeringpage.html" class="signup-btn">Sign Up to Volunteer</a>
+                    </div>
                 </div>
-                <div class="event-details">
-                    <h3>Empowerment Workshop</h3>
-                    <p>A powerful session focused on skill development,self-confidence and leadership training Learn how to make a difference in your community...</p>
-                    <a href="volunteeringpage.html"><button class="signup-btn">Sign Up</button></a>
+
+                <div class="event-card">
+                    <div class="event-date">
+                        <span class="day">14</span>
+                        <span class="month">Feb</span>
+                    </div>
+                    <div class="event-details">
+                        <h3>Women Empowerment Workshop</h3>
+                        <span class="event-loc"><i class="fas fa-map-marker-alt"></i> Panvel Co-op Center • 10:30 AM</span>
+                        <p>Hands-on skill development, financial literacy, and leadership mentorship for rural women entrepreneurs.</p>
+                        <a href="volunteeringpage.html" class="signup-btn">Sign Up to Volunteer</a>
+                    </div>
+                </div>
+
+                <div class="event-card">
+                    <div class="event-date">
+                        <span class="day">12</span>
+                        <span class="month">Mar</span>
+                    </div>
+                    <div class="event-details">
+                        <h3>Rural Health &amp; Vision Camp</h3>
+                        <span class="event-loc"><i class="fas fa-map-marker-alt"></i> Raigad Primary School • 08:30 AM</span>
+                        <p>Free preventive diagnostics, eye checkups, and medicine distribution alongside partner physicians.</p>
+                        <a href="volunteeringpage.html" class="signup-btn">Sign Up to Volunteer</a>
+                    </div>
+                </div>
+
+                <div class="event-card">
+                    <div class="event-date">
+                        <span class="day">22</span>
+                        <span class="month">Apr</span>
+                    </div>
+                    <div class="event-details">
+                        <h3>Clean Water &amp; Green Drive</h3>
+                        <span class="event-loc"><i class="fas fa-map-marker-alt"></i> Kharghar Eco Belt • 07:30 AM</span>
+                        <p>Earth Day sapling plantation drive and community water potability testing demonstration.</p>
+                        <a href="volunteeringpage.html" class="signup-btn">Sign Up to Volunteer</a>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- Quotes Section -->
-    <section id="quotes" class="quotes-section">
-        <h2>Inspirational Quotes</h2>
-        <div class="quotes-container">
-            <div class="quote-card">
-                <img src="/images/News/quotes1.jpg" alt="Quote Author">
-                <blockquote>
-                    "The best way to find yourself is to lose yourself in the service of others."
-                </blockquote>
-                <cite>- Mahatma Gandhi</cite>
+    <section id="quotes" class="section-block quotes-band">
+        <div class="page-wrap">
+            <div class="section-header">
+                <div>
+                    <span class="section-kicker">Words That Guide Us</span>
+                    <h2>Inspirational Quotes</h2>
+                </div>
             </div>
-            <div class="quote-card">
-                <img src="/images/News/quotes2.jpg" alt="Quote Author">
-                <blockquote>
-                    "We make a living by what we get, but we make a life by what we give."
-                </blockquote>
-                <cite>- Winston Churchill</cite>
-            </div>
-            <div class="quote-card">
-                <img src="/images/News/quotes3.jpg" alt="Quote Author">
-                <blockquote>
-                    "The purpose of life is not to be happy. It is to be useful, to be honorable, to be compassionate."
-                </blockquote>
-                <cite>- Ralph Waldo Emerson</cite>
+
+            <div class="quotes-container">
+                <div class="quote-card">
+                    <div>
+                        <div class="quote-avatar">MG</div>
+                        <blockquote>"The best way to find yourself is to lose yourself in the service of others."</blockquote>
+                    </div>
+                    <cite>— Mahatma Gandhi</cite>
+                </div>
+
+                <div class="quote-card">
+                    <div>
+                        <div class="quote-avatar">WC</div>
+                        <blockquote>"We make a living by what we get, but we make a life by what we give."</blockquote>
+                    </div>
+                    <cite>— Winston Churchill</cite>
+                </div>
+
+                <div class="quote-card">
+                    <div>
+                        <div class="quote-avatar">RE</div>
+                        <blockquote>"The purpose of life is not to be happy. It is to be useful, to be honorable, to be compassionate."</blockquote>
+                    </div>
+                    <cite>— Ralph Waldo Emerson</cite>
+                </div>
             </div>
         </div>
     </section>
 
     <!-- Newsletter Section -->
-    <section class="newsletter-section">
-        <div class="newsletter-content">
-            <h2>Stay Updated</h2>
-            <p>Subscribe to our newsletter for the latest news and updates</p>
-            <form class="newsletter-form">
-                <input type="email" placeholder="Enter your email">
-                <button type="submit">Subscribe</button>
-            </form>
-        </div>
-    </section>
+    <div class="page-wrap">
+        <section class="newsletter-section">
+            <div class="newsletter-content">
+                <h2>Stay Updated With Our Field Work</h2>
+                <p>Subscribe to receive monthly impact dispatches, transparent reports, and upcoming volunteer drives.</p>
+                <form class="newsletter-form" action="subscription-success.html" method="get">
+                    <input type="email" name="email" placeholder="Enter your email address" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </section>
+    </div>
 
     <!-- Footer -->
     <footer>
         <div class="footer-content">
-            <div class="footer-section">
-                <h3>About Us</h3>
-                <p>We are dedicated to making a positive impact in communities worldwide through sustainable development and humanitarian aid.</p>
+            <div class="footer-about">
+                <h3>Life Care Foundation</h3>
+                <p>We are a non-profit organization dedicated to improving lives and creating sustainable change across India.</p>
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                </div>
             </div>
-            <div class="footer-section">
+            <div class="footer-links">
                 <h3>Quick Links</h3>
                 <ul>
-                    <li><a href="#news">News</a></li>
-                    <li><a href="#stories">Stories</a></li>
-                    <li><a href="#events">Events</a></li>
-                    <li><a href="#quotes">Quotes</a></li>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="About us.html">About Us</a></li>
+                    <li><a href="features.html">Features</a></li>
+                    <li><a href="news.html">News</a></li>
+                    <li><a href="volunteeringpage.html">Get Involved</a></li>
+                    <li><a href="donationpage.html">Donate Now</a></li>
+                    <li><a href="contact us.html">Contact Us</a></li>
                 </ul>
             </div>
-            <div class="footer-section">
+            <div class="footer-links">
+                <h3>Useful Links</h3>
+                <ul>
+                    <li><a href="Terms of use.html">Terms of Use</a></li>
+                    <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                    <li><a href="FAQS.html">FAQs</a></li>
+                    <li><a href="admin-login.html">Admin Login</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
                 <h3>Contact Us</h3>
-                <p>Email: info@ngonews.org</p>
-                <p>Phone: +1 234 567 890</p>
-                <div class="social-links">
-                    <a href="#"><i class="fab fa-facebook"></i></a>
-                    <a href="#"><i class="fab fa-twitter"></i></a>
-                    <a href="#"><i class="fab fa-instagram"></i></a>
-                    <a href="#"><i class="fab fa-linkedin"></i></a>
-                </div>
+                <p><i class="fas fa-map-marker-alt"></i> New Panvel, Navi Mumbai, India</p>
+                <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+                <p><i class="fas fa-envelope"></i> info@lifecare_fdn.org</p>
             </div>
         </div>
         <div class="footer-bottom">
-            <p>&copy; 2024 NGO News. All rights reserved.</p>
+            <p>&copy; 2026 Life Care Foundation. All Rights Reserved.</p>
         </div>
     </footer>
 
-    <script src="/javascripts/news.js"></script>
+    <script src="js/news.js"></script>
 </body>
-</html> 
+</html>

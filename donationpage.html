@@ -3,107 +3,283 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Life Care Foundation - Donate & Make a Difference</title>
-    <link rel="stylesheet" href="/donationpage.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <title>Donate Now | Life Care Foundation</title>
+    <link rel="stylesheet" href="css/donationpage.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 <body>
     <header>
-        <div class="logo">
-            <h1>Life Care Foundation</h1>
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="images/gallery/logo-removebg.png" alt="Life Care Foundation Logo" />
+            </a>
+            <button type="button" class="burger" id="burgerBtn" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="features.html">Features</a></li>
+                    <li><a href="news.html">News</a></li>
+                    <li><a href="volunteeringpage.html">Volunteer</a></li>
+                    <li><a href="About us.html">About Us</a></li>
+                    <li><a href="contact us.html">Contact Us</a></li>
+                    <li><a href="donationpage.html" class="nav-cta active"><i class="fas fa-heart"></i> Donate Now</a></li>
+                </ul>
+            </nav>
         </div>
-        <nav>
-            <ul>
-                <li><a href="#" class="active">Home</a></li>
-                <li><a href="/aboutus.html">About Us</a></li>
-                <li><a href="/volunteer.html">Volunteer</a></li>
-                <li><a href="#">News</a></li>
-                <li><a href="#">Contact</a></li>
-            </ul>
-        </nav>
     </header>
 
     <section class="hero">
         <div class="hero-content">
-            <h1 class="animate-text">Be the Change You Wish to See</h1>
-            <p class="animate-text-delay">Your contribution today can transform someone's tomorrow. Join us in creating a world where everyone has access to basic necessities, education, and healthcare.</p>
+            <span class="hero-kicker"><i class="fas fa-heart"></i> Verified Community Giving</span>
+            <h1>Be the Change You Wish to See</h1>
+            <p>Your contribution today puts books in a child's hands, clean water in a village square, and urgent medical care within reach.</p>
             <blockquote id="hero-quote">"The best way to find yourself is to lose yourself in the service of others." — Mahatma Gandhi</blockquote>
-            <button class="donate-btn pulse" onclick="openDonateForm()">Donate Now</button>
+            <button type="button" class="donate-btn" onclick="openDonateForm()">
+                <i class="fas fa-hand-holding-heart"></i> Donate Now
+            </button>
+
+            <div class="trust-row">
+                <span><i class="fas fa-shield-alt"></i> Verified Impact</span>
+                <span><i class="fas fa-chart-pie"></i> 88% Direct Field Impact</span>
+                <span><i class="fas fa-receipt"></i> Instant Digital Receipt</span>
+            </div>
         </div>
     </section>
 
-    <section class="campaigns">
+    <!-- Quick Donate Strip -->
+    <div class="quick-donate-wrap">
+        <div class="quick-donate-card">
+            <div class="quick-donate-text">
+                <h3>Quick Support Gift</h3>
+                <p>Pick an amount to immediately sponsor school kits, meals, or clean water.</p>
+            </div>
+            <div class="quick-amounts">
+                <button type="button" class="quick-amt-btn" onclick="quickDonate(500)">₹500</button>
+                <button type="button" class="quick-amt-btn" onclick="quickDonate(1000)">₹1,000</button>
+                <button type="button" class="quick-amt-btn selected" onclick="quickDonate(2500)">₹2,500</button>
+                <button type="button" class="quick-amt-btn" onclick="quickDonate(5000)">₹5,000</button>
+                <button type="button" class="donate-btn" onclick="openDonateForm('', 2500)">Give Now</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Rotating Active Campaigns -->
+    <section class="campaigns" id="active-campaigns">
+        <span class="section-kicker">Verified Causes</span>
         <h2>Our Active Campaigns</h2>
-        <p>Choose a cause that resonates with your heart</p>
-        
-        <div class="slider-controls">
-            <button id="prev-btn" onclick="moveSlider(-1)"><i class="fas fa-chevron-left"></i></button>
-            <button id="next-btn" onclick="moveSlider(1)"><i class="fas fa-chevron-right"></i></button>
+        <p>Choose a cause that resonates with your heart and track real-time progress toward our milestone goals.</p>
+
+        <div class="campaigns-slider-wrap">
+            <div class="swiper campaign-swiper">
+                <div class="swiper-wrapper">
+                    <!-- Campaign 1 -->
+                    <div class="swiper-slide">
+                        <div class="campaign-card">
+                            <div class="campaign-img">
+                                <img src="images/hd/edu-program.jpg" alt="Education for All">
+                                <span class="campaign-tag">Education</span>
+                            </div>
+                            <div class="campaign-content">
+                                <h3>Education for All</h3>
+                                <p>Provide smart classroom tablets, bilingual books, and full tuition support to rural students.</p>
+                                <div class="campaign-progress">
+                                    <div class="progress-header">
+                                        <span>Campaign Progress</span>
+                                        <span class="progress-pct">75%</span>
+                                    </div>
+                                    <div class="progress-bar">
+                                        <div class="progress" style="width: 75%"></div>
+                                    </div>
+                                    <div class="progress-text">
+                                        <span class="raised">₹3,75,000 raised</span>
+                                        <span>Goal: ₹5,00,000</span>
+                                    </div>
+                                </div>
+                                <button type="button" class="donate-btn" onclick="openDonateForm('Education for All')">Donate Now</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Campaign 2 -->
+                    <div class="swiper-slide">
+                        <div class="campaign-card">
+                            <div class="campaign-img">
+                                <img src="images/hd/solar-village.jpg" alt="Clean Water Initiative">
+                                <span class="campaign-tag">Clean Water</span>
+                            </div>
+                            <div class="campaign-content">
+                                <h3>Clean Water Initiative</h3>
+                                <p>Install community solar water filtration kiosks in drought-prone villages across Maharashtra.</p>
+                                <div class="campaign-progress">
+                                    <div class="progress-header">
+                                        <span>Campaign Progress</span>
+                                        <span class="progress-pct">68%</span>
+                                    </div>
+                                    <div class="progress-bar">
+                                        <div class="progress" style="width: 68%"></div>
+                                    </div>
+                                    <div class="progress-text">
+                                        <span class="raised">₹1,36,000 raised</span>
+                                        <span>Goal: ₹2,00,000</span>
+                                    </div>
+                                </div>
+                                <button type="button" class="donate-btn" onclick="openDonateForm('Clean Water Initiative')">Donate Now</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Campaign 3 -->
+                    <div class="swiper-slide">
+                        <div class="campaign-card">
+                            <div class="campaign-img">
+                                <img src="images/hd/disaster-relief.jpg" alt="Healthcare Access">
+                                <span class="campaign-tag">Healthcare</span>
+                            </div>
+                            <div class="campaign-content">
+                                <h3>Healthcare Access</h3>
+                                <p>Fund mobile diagnostic clinics, eye screenings, and essential medicines for remote hamlets.</p>
+                                <div class="campaign-progress">
+                                    <div class="progress-header">
+                                        <span>Campaign Progress</span>
+                                        <span class="progress-pct">60%</span>
+                                    </div>
+                                    <div class="progress-bar">
+                                        <div class="progress" style="width: 60%"></div>
+                                    </div>
+                                    <div class="progress-text">
+                                        <span class="raised">₹1,80,000 raised</span>
+                                        <span>Goal: ₹3,00,000</span>
+                                    </div>
+                                </div>
+                                <button type="button" class="donate-btn" onclick="openDonateForm('Healthcare Access')">Donate Now</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Campaign 4 -->
+                    <div class="swiper-slide">
+                        <div class="campaign-card">
+                            <div class="campaign-img">
+                                <img src="images/hd/women-empowerment.jpg" alt="Women Empowerment">
+                                <span class="campaign-tag">Livelihoods</span>
+                            </div>
+                            <div class="campaign-content">
+                                <h3>Women Empowerment</h3>
+                                <p>Support tailoring cooperatives, financial literacy, and micro-enterprise seed grants for women.</p>
+                                <div class="campaign-progress">
+                                    <div class="progress-header">
+                                        <span>Campaign Progress</span>
+                                        <span class="progress-pct">85%</span>
+                                    </div>
+                                    <div class="progress-bar">
+                                        <div class="progress" style="width: 85%"></div>
+                                    </div>
+                                    <div class="progress-text">
+                                        <span class="raised">₹2,55,000 raised</span>
+                                        <span>Goal: ₹3,00,000</span>
+                                    </div>
+                                </div>
+                                <button type="button" class="donate-btn" onclick="openDonateForm('Women Empowerment')">Donate Now</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Campaign 5 -->
+                    <div class="swiper-slide">
+                        <div class="campaign-card">
+                            <div class="campaign-img">
+                                <img src="images/hd/food-security.jpg" alt="Food Security Program">
+                                <span class="campaign-tag">Nutrition</span>
+                            </div>
+                            <div class="campaign-content">
+                                <h3>Food Security Program</h3>
+                                <p>Fight child hunger by funding daily hot mid-day meals and emergency grain kits for families.</p>
+                                <div class="campaign-progress">
+                                    <div class="progress-header">
+                                        <span>Campaign Progress</span>
+                                        <span class="progress-pct">72%</span>
+                                    </div>
+                                    <div class="progress-bar">
+                                        <div class="progress" style="width: 72%"></div>
+                                    </div>
+                                    <div class="progress-text">
+                                        <span class="raised">₹1,44,000 raised</span>
+                                        <span>Goal: ₹2,00,000</span>
+                                    </div>
+                                </div>
+                                <button type="button" class="donate-btn" onclick="openDonateForm('Food Security Program')">Donate Now</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Campaign 6 -->
+                    <div class="swiper-slide">
+                        <div class="campaign-card">
+                            <div class="campaign-img">
+                                <img src="images/hd/elderly-care.jpg" alt="Senior Dignity & Elderly Care">
+                                <span class="campaign-tag">Elderly Care</span>
+                            </div>
+                            <div class="campaign-content">
+                                <h3>Senior Dignity &amp; Care</h3>
+                                <p>Provide monthly healthcare checkups, nutrition packs, and community companionship for seniors.</p>
+                                <div class="campaign-progress">
+                                    <div class="progress-header">
+                                        <span>Campaign Progress</span>
+                                        <span class="progress-pct">54%</span>
+                                    </div>
+                                    <div class="progress-bar">
+                                        <div class="progress" style="width: 54%"></div>
+                                    </div>
+                                    <div class="progress-text">
+                                        <span class="raised">₹1,62,000 raised</span>
+                                        <span>Goal: ₹3,00,000</span>
+                                    </div>
+                                </div>
+                                <button type="button" class="donate-btn" onclick="openDonateForm('Senior Dignity & Care')">Donate Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="swiper-pagination campaign-pagination"></div>
+            </div>
+
+            <button type="button" class="campaign-prev" aria-label="Previous campaign"><i class="fas fa-chevron-left"></i></button>
+            <button type="button" class="campaign-next" aria-label="Next campaign"><i class="fas fa-chevron-right"></i></button>
         </div>
-        
-        <div class="campaign-slider">
-            <div class="campaign-card" data-campaign="Education for All">
-                <!-- <img src="https://source.unsplash.com/random/400x300/?education" alt="Education Campaign"> -->
-                <h3>Education for All</h3>
-                <p>Support education for underprivileged children</p>
-                <div class="progress-container">
-                    <div class="progress-bar"></div>
-                    <div class="progress-text">0%</div>
+    </section>
+
+    <!-- Trust Section -->
+    <section class="trust-section">
+        <div class="trust-inner">
+            <span class="section-kicker">Donor Confidence</span>
+            <h2>Why Supporters Trust Life Care Foundation</h2>
+            <p>Every donation is protected by strict governance, transparent field reporting, and measurable community outcomes.</p>
+
+            <div class="trust-grid">
+                <div class="trust-card">
+                    <div class="trust-icon"><i class="fas fa-file-invoice-dollar"></i></div>
+                    <h3>Instant Digital Receipts</h3>
+                    <p>Every contribution generates a verified digital receipt and confirmation ID right away for your records.</p>
                 </div>
-                <div class="amount-text">₹0 / ₹100,000</div>
-                <button onclick="openDonateForm('Education for All')">Donate Now</button>
-            </div>
-            
-            <div class="campaign-card" data-campaign="Healthcare Initiative">
-                <!-- <img src="https://source.unsplash.com/random/400x300/?healthcare" alt="Healthcare Campaign"> -->
-                <h3>Healthcare Initiative</h3>
-                <p>Provide healthcare to rural communities</p>
-                <div class="progress-container">
-                    <div class="progress-bar"></div>
-                    <div class="progress-text">0%</div>
+                <div class="trust-card">
+                    <div class="trust-icon"><i class="fas fa-check-double"></i></div>
+                    <h3>Quarterly Field Audits</h3>
+                    <p>88% of total funds go directly into classrooms, clinics, and clean water installations—audited every quarter.</p>
                 </div>
-                <div class="amount-text">₹0 / ₹150,000</div>
-                <button onclick="openDonateForm('Healthcare Initiative')">Donate Now</button>
-            </div>
-            
-            <div class="campaign-card" data-campaign="Environmental Protection">
-                <!-- <img src="https://source.unsplash.com/random/400x300/?environment" alt="Environmental Campaign"> -->
-                <h3>Environmental Protection</h3>
-                <p>Protect and restore natural habitats & wildlife</p>
-                <div class="progress-container">
-                    <div class="progress-bar"></div>
-                    <div class="progress-text">0%</div>
+                <div class="trust-card">
+                    <div class="trust-icon"><i class="fas fa-hands-helping"></i></div>
+                    <h3>Community Co-Ownership</h3>
+                    <p>We train local village committees and women cooperatives so every initiative thrives long after launch.</p>
                 </div>
-                <div class="amount-text">₹0 / ₹200,000</div>
-                <button onclick="openDonateForm('Environmental Protection')">Donate Now</button>
-            </div>
-            
-            <div class="campaign-card" data-campaign="Women Empowerment">
-                <!-- <img src="https://source.unsplash.com/random/400x300/?women" alt="Women Empowerment Campaign"> -->
-                <h3>Women Empowerment</h3>
-                <p>Support women's education and skill development</p>
-                <div class="progress-container">
-                    <div class="progress-bar"></div>
-                    <div class="progress-text">0%</div>
-                </div>
-                <div class="amount-text">₹0 / ₹80,000</div>
-                <button onclick="openDonateForm('Women Empowerment')">Donate Now</button>
-            </div>
-            
-            <div class="campaign-card" data-campaign="Clean Water Project">
-                <!-- <img src="https://source.unsplash.com/random/400x300/?water" alt="Clean Water Campaign"> -->
-                <h3>Clean Water Project</h3>
-                <p>Provide clean water access to communities</p>
-                <div class="progress-container">
-                    <div class="progress-bar"></div>
-                    <div class="progress-text">0%</div>
-                </div>
-                <div class="amount-text">₹0 / ₹120,000</div>
-                <button onclick="openDonateForm('Clean Water Project')">Donate Now</button>
             </div>
         </div>
     </section>
 
+    <!-- Impact Stats -->
     <section class="impact">
         <h2>Our Impact So Far</h2>
         <div class="impact-stats">
@@ -117,46 +293,57 @@
             </div>
             <div class="stat">
                 <span class="count">₹1.5Cr+</span>
-                <p>Funds Raised</p>
+                <p>Funds Mobilized</p>
             </div>
             <div class="stat">
-                <span class="count">5,000+</span>
-                <p>Volunteers</p>
+                <span class="count">10,000+</span>
+                <p>Active Volunteers</p>
             </div>
         </div>
     </section>
 
+    <!-- Footer -->
     <footer>
         <div class="footer-content">
             <div class="footer-about">
                 <h3>Life Care Foundation</h3>
                 <p>We are a non-profit organization dedicated to improving lives and creating sustainable change across India.</p>
                 <div class="social-icons">
-                    <a href="#"><i class="fab fa-facebook"></i></a>
-                    <a href="#"><i class="fab fa-twitter"></i></a>
-                    <a href="#"><i class="fab fa-instagram"></i></a>
-                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
                 </div>
             </div>
             <div class="footer-links">
                 <h3>Quick Links</h3>
                 <ul>
-                    <li><a href="#">Home</a></li>
-                    <li><a href="#">About Us</a></li>
-                    <li><a href="#">News</a></li>
-                    <li><a href="#">Get Involved</a></li>
-                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="About us.html">About Us</a></li>
+                    <li><a href="features.html">Features</a></li>
+                    <li><a href="news.html">News</a></li>
+                    <li><a href="volunteeringpage.html">Get Involved</a></li>
+                    <li><a href="contact us.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h3>Useful Links</h3>
+                <ul>
+                    <li><a href="Terms of use.html">Terms of Use</a></li>
+                    <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                    <li><a href="FAQS.html">FAQs</a></li>
+                    <li><a href="admin-login.html">Admin Login</a></li>
                 </ul>
             </div>
             <div class="footer-contact">
                 <h3>Contact Us</h3>
-                <p><i class="fas fa-map-marker-alt"></i> 123 NGO Street, New Delhi, India</p>
+                <p><i class="fas fa-map-marker-alt"></i> New Panvel, Navi Mumbai, India</p>
                 <p><i class="fas fa-phone"></i> +91 98765 43210</p>
-                <p><i class="fas fa-envelope"></i> info@hopefoundation.org</p>
+                <p><i class="fas fa-envelope"></i> info@lifecare_fdn.org</p>
             </div>
         </div>
         <div class="footer-bottom">
-            <p>&copy; 2025 Life Care Foundation. All Rights Reserved.</p>
+            <p>&copy; 2026 Life Care Foundation. All Rights Reserved.</p>
         </div>
     </footer>
 
@@ -164,44 +351,67 @@
     <div id="donate-modal" class="modal">
         <div class="modal-content">
             <span class="close-btn" onclick="closeDonateForm()">&times;</span>
-            <h2>Make a Donation</h2>
+            <h2>Complete Your Donation</h2>
             <p id="campaign-name">Your generosity can change lives</p>
-            
+
+            <div class="freq-toggle">
+                <button type="button" class="freq-btn active" onclick="setFrequency(false, this)">One-Time Gift</button>
+                <button type="button" class="freq-btn" onclick="setFrequency(true, this)">Monthly Support</button>
+            </div>
+
             <form id="donation-form">
                 <div class="form-group">
-                    <label for="name">Full Name</label>
-                    <input type="text" id="name" name="name" required>
+                    <label for="campaign-select">Choose Campaign</label>
+                    <select id="campaign-select">
+                        <option value="General Impact Fund">General Impact Fund</option>
+                        <option value="Education for All">Education for All</option>
+                        <option value="Clean Water Initiative">Clean Water Initiative</option>
+                        <option value="Healthcare Access">Healthcare Access</option>
+                        <option value="Women Empowerment">Women Empowerment</option>
+                        <option value="Food Security Program">Food Security Program</option>
+                        <option value="Senior Dignity & Care">Senior Dignity &amp; Care</option>
+                    </select>
                 </div>
-                
-                <div class="form-group">
-                    <label for="email">Email Address</label>
-                    <input type="email" id="email" name="email" required pattern="[^@\s]+@[^@\s]+\.[^@\s]+" title="Please enter a valid email address">
-                </div>
-                
-                <div class="form-group">
-                    <label for="phone">Phone Number</label>
-                    <input type="tel" id="phone" name="phone" required>
-                </div>
-                
+
                 <div class="form-group">
                     <label>Donation Amount (₹)</label>
                     <div class="amount-options">
-                        <button type="button" class="amount-btn" onclick="selectAmount(50)">₹50</button>
-                        <button type="button" class="amount-btn" onclick="selectAmount(100)">₹100</button>
-                        <button type="button" class="amount-btn" onclick="selectAmount(200)">₹200</button>
                         <button type="button" class="amount-btn" onclick="selectAmount(500)">₹500</button>
-                        <button type="button" class="amount-btn" onclick="selectAmount(1000)">₹1000</button>
-                        <input type="number" id="custom-amount" placeholder="Custom Amount" onchange="updateAmount(this.value)">
+                        <button type="button" class="amount-btn" onclick="selectAmount(1000)">₹1,000</button>
+                        <button type="button" class="amount-btn" onclick="selectAmount(2500)">₹2,500</button>
+                        <button type="button" class="amount-btn" onclick="selectAmount(5000)">₹5,000</button>
+                        <button type="button" class="amount-btn" onclick="selectAmount(10000)">₹10,000</button>
+                        <input type="number" id="custom-amount" min="100" placeholder="Custom ₹" oninput="updateAmount(this.value)">
                     </div>
                     <p class="selected-amount">Selected: ₹<span id="amount-value">0</span></p>
                 </div>
-                
-                <div class="form-group checkbox-group">
-                    <input type="checkbox" id="recurring" name="recurring">
-                    <label for="recurring">Make this a monthly recurring donation</label>
+
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your full name" required>
                 </div>
-                
-                <button type="button" class="submit-btn" onclick="processPayment()">Donate Now</button>
+
+                <div class="form-group">
+                    <label for="email">Email Address (for receipt)</label>
+                    <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Payment Method</label>
+                    <div class="pay-methods">
+                        <button type="button" class="pay-method active" onclick="selectPayMethod(this)"><i class="fas fa-mobile-alt"></i> UPI</button>
+                        <button type="button" class="pay-method" onclick="selectPayMethod(this)"><i class="far fa-credit-card"></i> Card</button>
+                        <button type="button" class="pay-method" onclick="selectPayMethod(this)"><i class="fas fa-university"></i> NetBanking</button>
+                    </div>
+                </div>
+
+                <input type="checkbox" id="recurring" name="recurring" style="display:none;">
+                <button type="button" class="submit-btn" onclick="processPayment()">Proceed to Donate</button>
             </form>
         </div>
     </div>
@@ -209,9 +419,9 @@
     <!-- Payment Processing Modal -->
     <div id="payment-modal" class="modal">
         <div class="modal-content payment-processing">
-            <h2>Processing Payment</h2>
+            <h2>Processing Contribution</h2>
             <div class="loader"></div>
-            <p>Please wait while we process your donation...</p>
+            <p>Please wait while we verify your contribution securely...</p>
         </div>
     </div>
 
@@ -220,13 +430,15 @@
         <div class="modal-content success-message">
             <span class="close-btn" onclick="closeSuccessModal()">&times;</span>
             <i class="fas fa-check-circle"></i>
-            <h2>Thank You!</h2>
-            <p>Your donation of ₹<span id="success-amount"></span> has been processed successfully.</p>
-            <p>Together, we can make a difference!</p>
+            <h2>Thank You for Your Generosity!</h2>
+            <p>Your donation of <strong>₹<span id="success-amount"></span></strong> toward <strong id="success-campaign"></strong> has been recorded.</p>
+            <div class="receipt-ref" id="receipt-ref">Receipt ID: LCF-2026-0000</div>
+            <p>Together, we are building brighter, healthier communities.</p>
+            <button type="button" class="donate-btn" style="margin-top: 16px;" onclick="closeSuccessModal()">Done</button>
         </div>
     </div>
 
-    <script src="/javascripts/donation.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.js"></script>
+    <script src="js/donation.js"></script>
 </body>
 </html>
-

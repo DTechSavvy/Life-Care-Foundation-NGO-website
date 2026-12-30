@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Features & Impact Hub | Life Care Foundation</title>
+    <link rel="stylesheet" href="css/features.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="images/gallery/logo-removebg.png" alt="Life Care Foundation Logo">
+            </a>
+            <button class="burger" id="burgerBtn" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="features.html" class="active">Features</a></li>
+                <li><a href="news.html">News</a></li>
+                <li><a href="volunteeringpage.html">Volunteer</a></li>
+                <li><a href="About us.html">About Us</a></li>
+                <li><a href="contact us.html">Contact Us</a></li>
+                <li><a href="donationpage.html" class="nav-cta"><i class="fas fa-heart"></i> Donate Now</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <section class="features-hero">
+        <div class="hero-inner">
+            <span class="hero-badge"><i class="fas fa-sparkles"></i> Transparency &amp; Ground Impact</span>
+            <h1>Where Compassion Meets Measurable Change</h1>
+            <p>Explore the tools, field initiatives, and audited transparency systems that power every classroom, clinic, and clean-water project at Life Care Foundation.</p>
+            <div class="hero-actions">
+                <a href="#impact-calculator" class="btn-primary"><i class="fas fa-calculator"></i> Try Impact Calculator</a>
+                <a href="volunteeringpage.html" class="btn-outline"><i class="fas fa-hands-helping"></i> Join Field Team</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-block" id="impact-calculator">
+        <div class="wrap">
+            <div class="section-head">
+                <span class="section-kicker">Interactive Impact Estimator</span>
+                <h2>See Exactly What Your Contribution Achieves</h2>
+                <p>Select a contribution amount or enter your own to preview the real-world essentials delivered directly to partner communities.</p>
+            </div>
+
+            <div class="impact-calculator">
+                <div class="calc-controls">
+                    <h3>Choose Your Support Tier</h3>
+                    <p>88% of every rupee goes directly to verified field programs across education, healthcare, water, and nutrition.</p>
+                    <div class="amount-pills">
+                        <button type="button" class="amount-pill" data-amount="500">₹500</button>
+                        <button type="button" class="amount-pill active" data-amount="1500">₹1,500</button>
+                        <button type="button" class="amount-pill" data-amount="3000">₹3,000</button>
+                        <button type="button" class="amount-pill" data-amount="5000">₹5,000</button>
+                        <button type="button" class="amount-pill" data-amount="10000">₹10,000</button>
+                    </div>
+                    <div class="custom-input-wrap">
+                        <label for="calcCustom">Custom (₹)</label>
+                        <input type="number" id="calcCustom" min="100" step="100" value="1500">
+                    </div>
+                    <a href="donationpage.html?amount=1500" id="calcDonateLink" class="btn-primary">
+                        <i class="fas fa-heart"></i> Fund This Impact Now
+                    </a>
+                </div>
+
+                <div class="impact-outcomes">
+                    <div class="outcome-card">
+                        <i class="fas fa-book-open"></i>
+                        <span class="outcome-value" id="outBooks">3</span>
+                        <span class="outcome-label">Student School Kits Funded</span>
+                    </div>
+                    <div class="outcome-card">
+                        <i class="fas fa-utensils"></i>
+                        <span class="outcome-value" id="outMeals">30</span>
+                        <span class="outcome-label">Nutritious Hot Meals Served</span>
+                    </div>
+                    <div class="outcome-card">
+                        <i class="fas fa-tint"></i>
+                        <span class="outcome-value" id="outWater">750 L</span>
+                        <span class="outcome-label">Clean Filtered Drinking Water</span>
+                    </div>
+                    <div class="outcome-card">
+                        <i class="fas fa-stethoscope"></i>
+                        <span class="outcome-value" id="outHealth">2</span>
+                        <span class="outcome-label">Preventive Health Checkups</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-block alt">
+        <div class="wrap">
+            <div class="section-head">
+                <span class="section-kicker">Core Capabilities</span>
+                <h2>Six Pillars Powering Our Mission</h2>
+                <p>Each program is designed around local ownership, long-term resilience, and verifiable outcomes.</p>
+            </div>
+
+            <div class="pillars-grid">
+                <article class="pillar-card">
+                    <div class="pillar-icon"><i class="fas fa-laptop-code"></i></div>
+                    <h3>Smart Rural Classrooms</h3>
+                    <p>Solar-powered learning hubs equipped with bilingual tablets, STEM kits, and trained local educators reaching 10,000+ students.</p>
+                    <span class="pillar-meta"><i class="fas fa-check-circle"></i> 50 Learning Hubs Active</span>
+                </article>
+
+                <article class="pillar-card">
+                    <div class="pillar-icon"><i class="fas fa-hand-holding-medical"></i></div>
+                    <h3>Mobile Health Clinics</h3>
+                    <p>Weekly medical vans bringing maternal checkups, vision screening, and essential medicines directly to underserved hamlets.</p>
+                    <span class="pillar-meta"><i class="fas fa-check-circle"></i> 18,500+ Patients Treated</span>
+                </article>
+
+                <article class="pillar-card">
+                    <div class="pillar-icon"><i class="fas fa-water"></i></div>
+                    <h3>Solar Water Filtration</h3>
+                    <p>Zero-grid community water stations tested weekly for microbial safety, eliminating waterborne illness across drought belts.</p>
+                    <span class="pillar-meta"><i class="fas fa-check-circle"></i> 42 Villages Served</span>
+                </article>
+
+                <article class="pillar-card">
+                    <div class="pillar-icon"><i class="fas fa-female"></i></div>
+                    <h3>Women Co-op Incubators</h3>
+                    <p>Vocational tailoring, bookkeeping mentorship, and seed micro-grants helping rural women launch sustainable local businesses.</p>
+                    <span class="pillar-meta"><i class="fas fa-check-circle"></i> 650+ Women Entrepreneurs</span>
+                </article>
+
+                <article class="pillar-card">
+                    <div class="pillar-icon"><i class="fas fa-calendar-check"></i></div>
+                    <h3>Live Volunteer Dispatch</h3>
+                    <p>Real-time event countdowns, role matching, and briefing coordination connecting passionate citizens with verified field drives.</p>
+                    <span class="pillar-meta"><i class="fas fa-check-circle"></i> 10,000+ Active Volunteers</span>
+                </article>
+
+                <article class="pillar-card">
+                    <div class="pillar-icon"><i class="fas fa-shield-alt"></i></div>
+                    <h3>Audited Fund Transparency</h3>
+                    <p>Every donation generates an instant digital receipt and feeds into quarterly independently audited impact ledgers.</p>
+                    <span class="pillar-meta"><i class="fas fa-check-circle"></i> 100% Audited Impact Ledger</span>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-block">
+        <div class="wrap">
+            <div class="spotlight-grid">
+                <div class="spotlight-media">
+                    <img src="images/hd/women-empowerment.jpg" alt="Women Cooperative Tailoring Workshop">
+                </div>
+                <div class="spotlight-body">
+                    <span class="section-kicker">Featured Initiative Spotlight</span>
+                    <h3>Project Swavalamban: Village-Led Livelihoods</h3>
+                    <p>Launched across 18 districts in Maharashtra, Project Swavalamban pairs vocational skill training with direct market linkages so women-led cooperatives retain 100% of their earnings while mentoring younger girls.</p>
+                    <div class="spotlight-stats">
+                        <div class="s-stat">
+                            <strong>650+</strong>
+                            <span>Artisans Trained</span>
+                        </div>
+                        <div class="s-stat">
+                            <strong>3.2x</strong>
+                            <span>Avg. Income Lift</span>
+                        </div>
+                        <div class="s-stat">
+                            <strong>18</strong>
+                            <span>Active Clusters</span>
+                        </div>
+                    </div>
+                    <a href="news.html#stories" class="btn-primary"><i class="fas fa-book-reader"></i> Read Success Stories</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-block alt">
+        <div class="wrap">
+            <div class="section-head">
+                <span class="section-kicker">Accountability First</span>
+                <h2>Fund Utilization &amp; Quarterly Reports</h2>
+                <p>We publish clear financial breakdowns so every supporter knows how resources translate into community resilience.</p>
+            </div>
+
+            <div class="transparency-grid">
+                <div class="transparency-card">
+                    <h3>Where Every ₹100 Goes</h3>
+                    <div class="alloc-row">
+                        <div class="alloc-top"><span>Direct Field Programs (Education, Health, Water)</span><span>88%</span></div>
+                        <div class="alloc-track"><div class="alloc-fill" style="width: 88%;"></div></div>
+                    </div>
+                    <div class="alloc-row">
+                        <div class="alloc-top"><span>Field Monitoring &amp; Volunteer Operations</span><span>7%</span></div>
+                        <div class="alloc-track"><div class="alloc-fill" style="width: 7%;"></div></div>
+                    </div>
+                    <div class="alloc-row">
+                        <div class="alloc-top"><span>Community Outreach &amp; Administration</span><span>5%</span></div>
+                        <div class="alloc-track"><div class="alloc-fill" style="width: 5%;"></div></div>
+                    </div>
+                    <p style="font-size: 14px; color: var(--muted); margin-top: 14px;">
+                        Audited annually by independent chartered accountants with full public accountability.
+                    </p>
+                </div>
+
+                <div class="transparency-card">
+                    <h3>Impact &amp; Audit Snapshots</h3>
+                    <div class="report-list">
+                        <div class="report-item">
+                            <div>
+                                <h4>Annual Impact Report 2025–26</h4>
+                                <span>50,000+ lives reached • 200+ villages</span>
+                            </div>
+                            <button class="report-btn" onclick="openReport('annual2026')">View Summary</button>
+                        </div>
+                        <div class="report-item">
+                            <div>
+                                <h4>Clean Water &amp; Solar Audit Q3</h4>
+                                <span>42 filtration units • 99.4% uptime</span>
+                            </div>
+                            <button class="report-btn" onclick="openReport('water2026')">View Summary</button>
+                        </div>
+                        <div class="report-item">
+                            <div>
+                                <h4>Rural Digital Literacy Review</h4>
+                                <span>10,400 students • +40% literacy lift</span>
+                            </div>
+                            <button class="report-btn" onclick="openReport('edu2026')">View Summary</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="report-modal" id="reportModal">
+        <div class="report-modal-box">
+            <button class="report-modal-close" onclick="closeReport()" aria-label="Close modal">&times;</button>
+            <h3 id="reportTitle">Report Summary</h3>
+            <p id="reportSubtitle" style="color: var(--muted); font-size: 14.5px;"></p>
+            <ul id="reportBullets"></ul>
+            <a href="donationpage.html" class="btn-primary">Support Next Milestone</a>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-about">
+                <h3>Life Care Foundation</h3>
+                <p>We are a non-profit organization dedicated to improving lives and creating sustainable change across India.</p>
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="About us.html">About Us</a></li>
+                    <li><a href="features.html">Features</a></li>
+                    <li><a href="news.html">News</a></li>
+                    <li><a href="volunteeringpage.html">Get Involved</a></li>
+                    <li><a href="donationpage.html">Donate Now</a></li>
+                    <li><a href="contact us.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h3>Useful Links</h3>
+                <ul>
+                    <li><a href="Terms of use.html">Terms of Use</a></li>
+                    <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                    <li><a href="FAQS.html">FAQs</a></li>
+                    <li><a href="admin-login.html">Admin Login</a></li>
+                </ul>
+            </div>
+            <div class="footer-newsletter">
+                <h3>Newsletter</h3>
+                <p style="margin-bottom: 10px;">Receive monthly field updates and event invitations.</p>
+                <form action="subscription-success.html" method="get">
+                    <input type="email" name="email" placeholder="Enter your email" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Life Care Foundation. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const burgerBtn = document.getElementById('burgerBtn');
+        const navLinks = document.getElementById('navLinks');
+        burgerBtn.addEventListener('click', () => navLinks.classList.toggle('open'));
+
+        const pills = document.querySelectorAll('.amount-pill');
+        const customInput = document.getElementById('calcCustom');
+        const donateLink = document.getElementById('calcDonateLink');
+
+        function updateImpact(amount) {
+            const val = Math.max(100, Number(amount) || 500);
+            document.getElementById('outBooks').textContent = Math.max(1, Math.floor(val / 500));
+            document.getElementById('outMeals').textContent = Math.max(5, Math.floor(val / 50));
+            document.getElementById('outWater').textContent = (Math.floor(val / 2)).toLocaleString() + ' L';
+            document.getElementById('outHealth').textContent = Math.max(1, Math.floor(val / 750));
+            donateLink.href = 'donationpage.html?amount=' + val;
+        }
+
+        pills.forEach(pill => {
+            pill.addEventListener('click', () => {
+                pills.forEach(p => p.classList.remove('active'));
+                pill.classList.add('active');
+                const amt = pill.getAttribute('data-amount');
+                customInput.value = amt;
+                updateImpact(amt);
+            });
+        });
+
+        customInput.addEventListener('input', (e) => {
+            pills.forEach(p => p.classList.remove('active'));
+            updateImpact(e.target.value);
+        });
+
+        const reports = {
+            annual2026: {
+                title: 'Annual Impact Report 2025–26',
+                subtitle: 'Verified independent summary across 14 districts in India.',
+                bullets: [
+                    '₹1.52 Cr mobilized with 88.2% deployed directly into field programs.',
+                    '50,000+ individuals supported across education, clean water, and primary health.',
+                    '10,000+ active volunteers completing 120,000+ documented community hours.'
+                ]
+            },
+            water2026: {
+                title: 'Clean Water & Solar Audit Q3',
+                subtitle: 'Quarterly engineering and water-potability inspection results.',
+                bullets: [
+                    '42 solar-powered community filtration stations running at 99.4% uptime.',
+                    'Weekly TDS and microbial testing passed across 100% of active kiosks.',
+                    '68% drop in seasonal waterborne clinic visits in partner villages.'
+                ]
+            },
+            edu2026: {
+                title: 'Rural Digital Literacy Review',
+                subtitle: 'Learning outcome assessment across 50 rural Smart Classrooms.',
+                bullets: [
+                    '10,400 students enrolled in foundational math, science, and digital skills.',
+                    '40% average improvement in standardized reading comprehension scores.',
+                    '500+ community teachers trained in interactive bilingual instruction.'
+                ]
+            }
+        };
+
+        function openReport(key) {
+            const data = reports[key];
+            if (!data) return;
+            document.getElementById('reportTitle').textContent = data.title;
+            document.getElementById('reportSubtitle').textContent = data.subtitle;
+            document.getElementById('reportBullets').innerHTML = data.bullets.map(b => `<li>${b}</li>`).join('');
+            document.getElementById('reportModal').classList.add('open');
+        }
+
+        function closeReport() {
+            document.getElementById('reportModal').classList.remove('open');
+        }
+
+        document.getElementById('reportModal').addEventListener('click', (e) => {
+            if (e.target.id === 'reportModal') closeReport();
+        });
+    </script>
+</body>
+</html>

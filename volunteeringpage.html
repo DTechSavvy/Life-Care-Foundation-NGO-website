@@ -3,248 +3,333 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NGO Volunteering</title>
-    <link rel="stylesheet" href="volunteeringpage.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <script src="/javascripts/scriptvolunteering.js"></script>
-      <script src="/javascripts/scriptvolunteering.js"></script>
+    <title>Volunteer With Us | Life Care Foundation</title>
+    <link rel="stylesheet" href="css/volunteeringpage.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 <body>
-    <nav class="navbar">
-        <div class="logo">
-            <img src="/images/gallery/logo-removebg.png" alt="NGO logo" />
-               </div>
-        <div class="nav-links">
-            <a href="#home">Home</a>
-            <a href="#events">Events</a>
-            <a href="#about">About</a>
-            <a href="#contact">Contact</a>
-            <a href="admin_login.html" class="admin-link">Admin Login</a>
+    <header class="site-header">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="images/gallery/logo-removebg.png" alt="Life Care Foundation Logo" />
+            </a>
+            <button type="button" class="burger" id="burgerBtn" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="features.html">Features</a></li>
+                <li><a href="news.html">News</a></li>
+                <li><a href="volunteeringpage.html" class="active">Volunteer</a></li>
+                <li><a href="About us.html">About Us</a></li>
+                <li><a href="contact us.html">Contact Us</a></li>
+                <li><a href="donationpage.html" class="nav-cta"><i class="fas fa-heart"></i> Donate Now</a></li>
+            </ul>
         </div>
-    </nav>
+    </header>
 
     <main>
-        <!-- Hero Section with Image Background -->
+        <!-- Hero Section -->
         <section id="home" class="hero">
             <div class="image-background">
                 <div class="overlay"></div>
             </div>
             <div class="hero-content">
-                <h1>Make a Difference Today</h1>
-                <p>Join our community of volunteers and help create positive change in the world.</p>
-                <a href="#events" class="cta-button">Get Started</a>
-            </div>
-        </section>
-
-        <section id="events" class="events-section">
-            <h1 class="section-title">UPCOMING EVENTS</h1>
-            <div class="events-grid">
-                <!-- Event 1 -->
-                <div class="event-card">
-                    <div class="event-content">
-                        <h3>Initial Volunteer Briefing</h3>
-                        <p>Join us for an introductory session to help volunteers get started on their journey of making a difference!</p>
-                        <div class="event-date">
-                            <i class="far fa-calendar"></i> April 14, 2025 | 
-                            <i class="far fa-clock"></i> 08:00 AM
-                        </div>
-                        <div class="countdown-timer">
-                            <div class="countdown-item">
-                                <span class="number">00</span>
-                                <span class="label">Days</span>
-                            </div>
-                            <div class="countdown-item">
-                                <span class="number">00</span>
-                                <span class="label">Hours</span>
-                            </div>
-                            <div class="countdown-item">
-                                <span class="number">00</span>
-                                <span class="label">Mins</span>
-                            </div>
-                            <div class="countdown-item">
-                                <span class="number">00</span>
-                                <span class="label">Secs</span>
-                            </div>
-                        </div>
-                        <button class="register-btn" onclick="openRegistrationModal('Initial Volunteer Briefing', 'April 14, 2025')">Register Now</button>
-                    </div>
+                <span class="hero-badge"><i class="fas fa-hands-helping"></i> Volunteer Network</span>
+                <h1>Step Up, Serve With Heart, Transform Communities</h1>
+                <p>Join 10,000+ passionate students, professionals, and citizens driving education, healthcare, and clean-water initiatives on the ground.</p>
+                <div class="hero-actions">
+                    <a href="#events" class="cta-button"><i class="fas fa-calendar-check"></i> Explore Upcoming Drives</a>
+                    <button type="button" class="cta-secondary" onclick="openRegistrationModal('General Volunteer Application', 'Flexible Schedule')">
+                        <i class="fas fa-user-plus"></i> Quick Apply
+                    </button>
                 </div>
-
-                <!-- Event 2 -->
-                <div class="event-card">
-                    <div class="event-content">
-                        <h3>Empowerment Workshop</h3>
-                        <p>A powerful session focused on skill development, self-confidence, and leadership training.</p>
-                        <div class="event-date">
-                            <i class="far fa-calendar"></i> May 20, 2025 | 
-                            <i class="far fa-clock"></i> 10:30 AM
-                        </div>
-                        <div class="countdown-timer">
-                            <div class="countdown-item">
-                                <span class="number">00</span>
-                                <span class="label">Days</span>
-                            </div>
-                            <div class="countdown-item">
-                                <span class="number">00</span>
-                                <span class="label">Hours</span>
-                            </div>
-                            <div class="countdown-item">
-                                <span class="number">00</span>
-                                <span class="label">Mins</span>
-                            </div>
-                            <div class="countdown-item">
-                                <span class="number">00</span>
-                                <span class="label">Secs</span>
-                            </div>
-                        </div>
-                        <button class="register-btn" onclick="openRegistrationModal('Empowerment Workshop', 'May 20, 2025')">Register Now</button>
+                <div class="hero-stats">
+                    <div class="hero-stat">
+                        <strong>10,000+</strong>
+                        <span>Active Volunteers</span>
                     </div>
-                </div>
-
-                <!-- Event 3 -->
-                <div class="event-card">
-                    <div class="event-content">
-                        <h3>Awareness Campaign</h3>
-                        <p>Raising awareness on crucial social issues and promoting meaningful action.</p>
-                        <div class="event-date">
-                            <i class="far fa-calendar"></i> June 10, 2025 | 
-                            <i class="far fa-clock"></i> 09:00 AM
-                        </div>
-                        <div class="countdown-timer">
-                            <div class="countdown-item">
-                                <span class="number">00</span>
-                                <span class="label">Days</span>
-                            </div>
-                            <div class="countdown-item">
-                                <span class="number">00</span>
-                                <span class="label">Hours</span>
-                            </div>
-                            <div class="countdown-item">
-                                <span class="number">00</span>
-                                <span class="label">Mins</span>
-                            </div>
-                            <div class="countdown-item">
-                                <span class="number">00</span>
-                                <span class="label">Secs</span>
-                            </div>
-                        </div>
-                        <button class="register-btn" onclick="openRegistrationModal('Awareness Campaign', 'June 10, 2025')">Register Now</button>
+                    <div class="hero-stat">
+                        <strong>120K+</strong>
+                        <span>Hours Contributed</span>
                     </div>
-                </div>
-
-                <!-- Event 4 -->
-                <div class="event-card">
-                    <div class="event-content">
-                        <h3>Inspire and Inform Summit</h3>
-                        <p>A high-energy conference designed to inspire and educate individuals on leadership and innovation.</p>
-                        <div class="event-date">
-                            <i class="far fa-calendar"></i> July 05, 2025 | 
-                            <i class="far fa-clock"></i> 11:45 AM
-                        </div>
-                        <div class="countdown-timer">
-                            <div class="countdown-item">
-                                <span class="number">00</span>
-                                <span class="label">Days</span>
-                            </div>
-                            <div class="countdown-item">
-                                <span class="number">00</span>
-                                <span class="label">Hours</span>
-                            </div>
-                            <div class="countdown-item">
-                                <span class="number">00</span>
-                                <span class="label">Mins</span>
-                            </div>
-                            <div class="countdown-item">
-                                <span class="number">00</span>
-                                <span class="label">Secs</span>
-                            </div>
-                        </div>
-                        <button class="register-btn" onclick="openRegistrationModal('Inspire and Inform Summit', 'July 05, 2025')">Register Now</button>
+                    <div class="hero-stat">
+                        <strong>14</strong>
+                        <span>Active Districts</span>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- About Section -->
-        <section id="about" class="about-section">
-            <div class="about-container">
-                <h2 class="section-title">ABOUT US</h2>
+        <!-- Volunteer Tracks -->
+        <section class="section-block white-band">
+            <div class="wrap">
+                <div class="section-head">
+                    <span class="section-kicker">Volunteer Tracks</span>
+                    <h2>Choose How You Want to Contribute</h2>
+                    <p>Pick a track that fits your skills and weekly schedule—no prior NGO experience required.</p>
+                </div>
+
+                <div class="roles-grid">
+                    <div class="role-card">
+                        <div>
+                            <div class="role-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+                            <h3>Classroom &amp; STEM Mentor</h3>
+                            <p>Tutor primary school learners in reading, mathematics, and digital tablet literacy at evening hubs.</p>
+                            <span class="role-time">4 hrs / week</span>
+                        </div>
+                        <button type="button" class="role-btn" onclick="openRegistrationModal('Classroom & STEM Mentor Track', 'Weekly Cohort', 'education')">Apply for Track</button>
+                    </div>
+
+                    <div class="role-card">
+                        <div>
+                            <div class="role-icon"><i class="fas fa-heartbeat"></i></div>
+                            <h3>Health &amp; Relief Aide</h3>
+                            <p>Assist doctors and community nurses with patient check-ins, vision camps, and medicine kit logistics.</p>
+                            <span class="role-time">Weekend Camps</span>
+                        </div>
+                        <button type="button" class="role-btn" onclick="openRegistrationModal('Health & Relief Aide Track', 'Weekend Camps', 'healthcare')">Apply for Track</button>
+                    </div>
+
+                    <div class="role-card">
+                        <div>
+                            <div class="role-icon"><i class="fas fa-seedling"></i></div>
+                            <h3>Water &amp; Eco Steward</h3>
+                            <p>Lead sapling plantations, rainwater harvesting workshops, and village water-quality testing drives.</p>
+                            <span class="role-time">Bi-weekly Drives</span>
+                        </div>
+                        <button type="button" class="role-btn" onclick="openRegistrationModal('Water & Eco Steward Track', 'Bi-weekly Drives', 'environment')">Apply for Track</button>
+                    </div>
+
+                    <div class="role-card">
+                        <div>
+                            <div class="role-icon"><i class="fas fa-bullhorn"></i></div>
+                            <h3>Events &amp; Outreach Lead</h3>
+                            <p>Coordinate campus chapters, document field photography, and help organize city-wide donation drives.</p>
+                            <span class="role-time">Flexible / Hybrid</span>
+                        </div>
+                        <button type="button" class="role-btn" onclick="openRegistrationModal('Events & Outreach Lead Track', 'Flexible Schedule', 'community')">Apply for Track</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Upcoming Drives -->
+        <section id="events" class="section-block">
+            <div class="wrap">
+                <div class="section-head">
+                    <span class="section-kicker">Mark Your Calendar</span>
+                    <h2>Upcoming Volunteer Drives</h2>
+                    <p>Reserve your spot at an upcoming briefing, camp, or community workshop with live countdown tracking.</p>
+                </div>
+
+                <div class="events-grid">
+                    <!-- Event 1 -->
+                    <div class="event-card">
+                        <div class="event-content">
+                            <span class="event-badge">Orientation</span>
+                            <h3>Initial Volunteer Briefing</h3>
+                            <p>Introductory onboarding session to help new volunteers choose field tracks and meet chapter leads.</p>
+                            <div class="event-date">
+                                <i class="far fa-calendar"></i> January 18, 2027 |
+                                <i class="far fa-clock"></i> 09:00 AM
+                            </div>
+                            <div class="event-venue"><i class="fas fa-map-marker-alt"></i> Navi Mumbai Community Hub</div>
+                            <div class="countdown-timer">
+                                <div class="countdown-item"><span class="number">00</span><span class="label">Days</span></div>
+                                <div class="countdown-item"><span class="number">00</span><span class="label">Hours</span></div>
+                                <div class="countdown-item"><span class="number">00</span><span class="label">Mins</span></div>
+                                <div class="countdown-item"><span class="number">00</span><span class="label">Secs</span></div>
+                            </div>
+                        </div>
+                        <button type="button" class="register-btn" onclick="openRegistrationModal('Initial Volunteer Briefing', 'January 18, 2027')">Register Now</button>
+                    </div>
+
+                    <!-- Event 2 -->
+                    <div class="event-card">
+                        <div class="event-content">
+                            <span class="event-badge">Skill Building</span>
+                            <h3>Women Empowerment Workshop</h3>
+                            <p>Hands-on session supporting women artisans with digital bookkeeping, packaging, and leadership skills.</p>
+                            <div class="event-date">
+                                <i class="far fa-calendar"></i> February 14, 2027 |
+                                <i class="far fa-clock"></i> 10:30 AM
+                            </div>
+                            <div class="event-venue"><i class="fas fa-map-marker-alt"></i> Panvel Co-op Center</div>
+                            <div class="countdown-timer">
+                                <div class="countdown-item"><span class="number">00</span><span class="label">Days</span></div>
+                                <div class="countdown-item"><span class="number">00</span><span class="label">Hours</span></div>
+                                <div class="countdown-item"><span class="number">00</span><span class="label">Mins</span></div>
+                                <div class="countdown-item"><span class="number">00</span><span class="label">Secs</span></div>
+                            </div>
+                        </div>
+                        <button type="button" class="register-btn" onclick="openRegistrationModal('Women Empowerment Workshop', 'February 14, 2027')">Register Now</button>
+                    </div>
+
+                    <!-- Event 3 -->
+                    <div class="event-card">
+                        <div class="event-content">
+                            <span class="event-badge">Healthcare</span>
+                            <h3>Rural Health &amp; Vision Camp</h3>
+                            <p>Coordinate patient registration, eyeglass distribution, and nutrition guidance alongside physicians.</p>
+                            <div class="event-date">
+                                <i class="far fa-calendar"></i> March 12, 2027 |
+                                <i class="far fa-clock"></i> 08:30 AM
+                            </div>
+                            <div class="event-venue"><i class="fas fa-map-marker-alt"></i> Raigad Primary School</div>
+                            <div class="countdown-timer">
+                                <div class="countdown-item"><span class="number">00</span><span class="label">Days</span></div>
+                                <div class="countdown-item"><span class="number">00</span><span class="label">Hours</span></div>
+                                <div class="countdown-item"><span class="number">00</span><span class="label">Mins</span></div>
+                                <div class="countdown-item"><span class="number">00</span><span class="label">Secs</span></div>
+                            </div>
+                        </div>
+                        <button type="button" class="register-btn" onclick="openRegistrationModal('Rural Health & Vision Camp', 'March 12, 2027')">Register Now</button>
+                    </div>
+
+                    <!-- Event 4 -->
+                    <div class="event-card">
+                        <div class="event-content">
+                            <span class="event-badge">Environment</span>
+                            <h3>Clean Water &amp; Green Drive</h3>
+                            <p>Community water potability testing and 1,500-sapling Earth Day plantation across local watersheds.</p>
+                            <div class="event-date">
+                                <i class="far fa-calendar"></i> April 22, 2027 |
+                                <i class="far fa-clock"></i> 07:30 AM
+                            </div>
+                            <div class="event-venue"><i class="fas fa-map-marker-alt"></i> Kharghar Eco Park Belt</div>
+                            <div class="countdown-timer">
+                                <div class="countdown-item"><span class="number">00</span><span class="label">Days</span></div>
+                                <div class="countdown-item"><span class="number">00</span><span class="label">Hours</span></div>
+                                <div class="countdown-item"><span class="number">00</span><span class="label">Mins</span></div>
+                                <div class="countdown-item"><span class="number">00</span><span class="label">Secs</span></div>
+                            </div>
+                        </div>
+                        <button type="button" class="register-btn" onclick="openRegistrationModal('Clean Water & Green Drive', 'April 22, 2027')">Register Now</button>
+                    </div>
+
+                    <!-- Event 5 -->
+                    <div class="event-card">
+                        <div class="event-content">
+                            <span class="event-badge">Education</span>
+                            <h3>Back-to-School Kit Drive</h3>
+                            <p>Pack and deliver 1,200 backpacks, solar study lamps, and workbooks ahead of the new academic year.</p>
+                            <div class="event-date">
+                                <i class="far fa-calendar"></i> May 18, 2027 |
+                                <i class="far fa-clock"></i> 09:30 AM
+                            </div>
+                            <div class="event-venue"><i class="fas fa-map-marker-alt"></i> Thane &amp; Palghar Clusters</div>
+                            <div class="countdown-timer">
+                                <div class="countdown-item"><span class="number">00</span><span class="label">Days</span></div>
+                                <div class="countdown-item"><span class="number">00</span><span class="label">Hours</span></div>
+                                <div class="countdown-item"><span class="number">00</span><span class="label">Mins</span></div>
+                                <div class="countdown-item"><span class="number">00</span><span class="label">Secs</span></div>
+                            </div>
+                        </div>
+                        <button type="button" class="register-btn" onclick="openRegistrationModal('Back-to-School Kit Drive', 'May 18, 2027')">Register Now</button>
+                    </div>
+
+                    <!-- Event 6 -->
+                    <div class="event-card">
+                        <div class="event-content">
+                            <span class="event-badge">Annual Summit</span>
+                            <h3>Inspire &amp; Inform Summit 2027</h3>
+                            <p>Annual gathering uniting volunteer leaders, educators, and social innovators across Maharashtra.</p>
+                            <div class="event-date">
+                                <i class="far fa-calendar"></i> June 20, 2027 |
+                                <i class="far fa-clock"></i> 11:00 AM
+                            </div>
+                            <div class="event-venue"><i class="fas fa-map-marker-alt"></i> Mumbai Civic Auditorium</div>
+                            <div class="countdown-timer">
+                                <div class="countdown-item"><span class="number">00</span><span class="label">Days</span></div>
+                                <div class="countdown-item"><span class="number">00</span><span class="label">Hours</span></div>
+                                <div class="countdown-item"><span class="number">00</span><span class="label">Mins</span></div>
+                                <div class="countdown-item"><span class="number">00</span><span class="label">Secs</span></div>
+                            </div>
+                        </div>
+                        <button type="button" class="register-btn" onclick="openRegistrationModal('Inspire & Inform Summit 2027', 'June 20, 2027')">Register Now</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Values Section -->
+        <section id="about" class="section-block white-band">
+            <div class="wrap">
+                <div class="section-head">
+                    <span class="section-kicker">Our Culture</span>
+                    <h2>Why Volunteer With Life Care Foundation</h2>
+                </div>
                 <div class="about-content">
                     <div class="about-card">
-                        <div class="about-icon">
-                            <i class="fas fa-heart"></i>
-                        </div>
+                        <div class="about-icon"><i class="fas fa-heart"></i></div>
                         <h3>Our Mission</h3>
-                        <p>Dedicated to creating positive change through volunteer initiatives and community engagement.</p>
+                        <p>Creating lasting grassroots change through verified volunteer initiatives and local partnerships.</p>
                     </div>
                     <div class="about-card">
-                        <div class="about-icon">
-                            <i class="fas fa-hands-helping"></i>
-                        </div>
+                        <div class="about-icon"><i class="fas fa-hands-helping"></i></div>
                         <h3>Our Vision</h3>
-                        <p>Building a world where every individual has the opportunity to make a meaningful impact.</p>
+                        <p>Building resilient communities where every child and family thrives with dignity and opportunity.</p>
                     </div>
                     <div class="about-card">
-                        <div class="about-icon">
-                            <i class="fas fa-users"></i>
-                        </div>
-                        <h3>Our Values</h3>
-                        <p>Compassion, dedication, and community-driven action guide everything we do.</p>
+                        <div class="about-icon"><i class="fas fa-certificate"></i></div>
+                        <h3>Verified Experience</h3>
+                        <p>Receive official service certificates, field training, and mentorship from chapter coordinators.</p>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Contact Section -->
-        <section id="contact" class="contact-section">
-            <div class="contact-container">
-                <h2 class="section-title">GET IN TOUCH</h2>
+        <!-- Volunteer Desk Contact -->
+        <section id="contact" class="section-block">
+            <div class="wrap">
+                <div class="section-head">
+                    <span class="section-kicker">Volunteer Desk</span>
+                    <h2>Questions Before You Join?</h2>
+                    <p>Reach our volunteer coordinator directly or send a quick note below.</p>
+                </div>
+
                 <div class="contact-wrapper">
                     <div class="contact-info">
                         <div class="info-card">
-                            <div class="info-icon">
-                                <i class="fas fa-map-marker-alt"></i>
-                            </div>
+                            <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
                             <div class="info-content">
-                                <h3>Our Location</h3>
-                                <p>123 Volunteer Street, City, Country</p>
+                                <h3>Our Campus</h3>
+                                <p>Sector 16, New Panvel, Navi Mumbai, Maharashtra 410206</p>
                             </div>
                         </div>
                         <div class="info-card">
-                            <div class="info-icon">
-                                <i class="fas fa-phone"></i>
-                            </div>
+                            <div class="info-icon"><i class="fas fa-phone"></i></div>
                             <div class="info-content">
-                                <h3>Call Us</h3>
-                                <p>+1 234 567 890</p>
+                                <h3>Call Coordinator</h3>
+                                <p>+91 98765 43210</p>
                             </div>
                         </div>
                         <div class="info-card">
-                            <div class="info-icon">
-                                <i class="fas fa-envelope"></i>
-                            </div>
+                            <div class="info-icon"><i class="fas fa-envelope"></i></div>
                             <div class="info-content">
                                 <h3>Email Us</h3>
-                                <p>contact@lifecare.org</p>
+                                <p>info@lifecare_fdn.org</p>
                             </div>
                         </div>
                     </div>
+
                     <div class="contact-form-container">
                         <form class="contact-form">
                             <div class="form-group">
-                                <input type="text" name="name" placeholder="Your Name" required>
+                                <input type="text" name="name" placeholder="Your Full Name" required>
                             </div>
                             <div class="form-group">
-                                <input type="email" name="email" placeholder="Your Email" required>
+                                <input type="email" name="email" placeholder="Your Email Address" required>
                             </div>
                             <div class="form-group">
-                                <input type="text" name="subject" placeholder="Subject" required>
+                                <input type="text" name="subject" placeholder="Topic (e.g., College Group Volunteering)" required>
                             </div>
                             <div class="form-group">
-                                <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+                                <textarea name="message" placeholder="Tell us how you'd like to get involved..." rows="4" required></textarea>
                             </div>
                             <button type="submit" class="submit-btn">
-                                <span>Send Message</span>
+                                <span>Send Volunteer Inquiry</span>
                                 <i class="fas fa-paper-plane"></i>
                             </button>
                         </form>
@@ -260,31 +345,41 @@
                 <h3>Life Care Foundation</h3>
                 <p>We are a non-profit organization dedicated to improving lives and creating sustainable change across India.</p>
                 <div class="social-icons">
-                    <a href="#"><i class="fab fa-facebook"></i></a>
-                    <a href="#"><i class="fab fa-twitter"></i></a>
-                    <a href="#"><i class="fab fa-instagram"></i></a>
-                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
                 </div>
             </div>
             <div class="footer-links">
                 <h3>Quick Links</h3>
                 <ul>
-                    <li><a href="/index.html">Home</a></li>
-                    <li><a href="/About us.html">About Us</a></li>
-                    <li><a href="/news.html">News</a></li>
-                    <li><a href="/volunteeringpage.html">Get Involved</a></li>
-                    <li><a href="/contact us.html">Contact Us</a></li>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="About us.html">About Us</a></li>
+                    <li><a href="features.html">Features</a></li>
+                    <li><a href="news.html">News</a></li>
+                    <li><a href="donationpage.html">Donate Now</a></li>
+                    <li><a href="contact us.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h3>Useful Links</h3>
+                <ul>
+                    <li><a href="Terms of use.html">Terms of Use</a></li>
+                    <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                    <li><a href="FAQS.html">FAQs</a></li>
+                    <li><a href="admin-login.html">Admin Login</a></li>
                 </ul>
             </div>
             <div class="footer-contact">
                 <h3>Contact Us</h3>
-                <p><i class="fas fa-map-marker-alt"></i> 123 NGO Street, Mumbai, India</p>
+                <p><i class="fas fa-map-marker-alt"></i> New Panvel, Navi Mumbai, India</p>
                 <p><i class="fas fa-phone"></i> +91 98765 43210</p>
                 <p><i class="fas fa-envelope"></i> info@lifecare_fdn.org</p>
             </div>
         </div>
         <div class="footer-bottom">
-            <p>&copy; 2025 Life Care Foundation. All Rights Reserved.</p>
+            <p>&copy; 2026 Life Care Foundation. All Rights Reserved.</p>
         </div>
     </footer>
 
@@ -292,50 +387,62 @@
     <div id="registrationModal" class="modal">
         <div class="modal-content">
             <span class="close-modal">&times;</span>
-            <h2>Event Registration</h2>
+            <h2>Volunteer Registration</h2>
             <div id="eventDetails" class="event-details">
                 <h3 id="modalEventTitle"></h3>
                 <p id="modalEventDate"></p>
             </div>
+
+            <div class="reg-success-box" id="regSuccessBox">
+                <i class="fas fa-check-circle"></i>
+                <h3>Registration Confirmed!</h3>
+                <p id="regSuccessMsg">Thank you for stepping up. Our coordinator will reach out with your briefing details.</p>
+                <button type="button" class="cta-button" onclick="closeRegModal()">Done</button>
+            </div>
+
             <form id="registrationForm" class="registration-form">
-                <div class="form-group">
-                    <label for="fullName">Full Name</label>
-                    <input type="text" id="fullName" name="fullName" required>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="fullName">Full Name</label>
+                        <input type="text" id="fullName" name="fullName" placeholder="Your full name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                    </div>
                 </div>
-                <div class="form-group">
-                    <label for="email">Email Address</label>
-                    <input type="email" id="email" name="email" required>
-                </div>
-                <div class="form-group">
-                    <label for="phone">Phone Number</label>
-                    <input type="tel" id="phone" name="phone" required>
-                </div>
-                <div class="form-group">
-                    <label for="age">Age</label>
-                    <input type="number" id="age" name="age" min="18" required>
-                </div>
-                <div class="form-group">
-                    <label for="experience">Previous Volunteer Experience</label>
-                    <textarea id="experience" name="experience" rows="3"></textarea>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="age">Age (18+)</label>
+                        <input type="number" id="age" name="age" min="18" max="100" placeholder="21" required>
+                    </div>
                 </div>
                 <div class="form-group">
                     <label for="availability">Availability (Hours per week)</label>
-                    <input type="number" id="availability" name="availability" min="1" max="40" required>
+                    <input type="number" id="availability" name="availability" min="1" max="40" placeholder="4" required>
                 </div>
                 <div class="form-group">
                     <label for="interests">Areas of Interest</label>
                     <select id="interests" name="interests" multiple required>
-                        <option value="education">Education</option>
-                        <option value="environment">Environment</option>
-                        <option value="healthcare">Healthcare</option>
+                        <option value="education">Education &amp; Mentoring</option>
+                        <option value="healthcare">Healthcare &amp; Medical Camps</option>
+                        <option value="environment">Clean Water &amp; Environment</option>
                         <option value="community">Community Development</option>
-                        <option value="social">Social Services</option>
+                        <option value="social">Events &amp; Outreach</option>
                     </select>
+                </div>
+                <div class="form-group">
+                    <label for="experience">Relevant Skills or Experience (Optional)</label>
+                    <textarea id="experience" name="experience" rows="2" placeholder="Teaching, logistics, first aid, photography..."></textarea>
                 </div>
                 <div class="form-group">
                     <label class="checkbox-label">
                         <input type="checkbox" name="terms" required>
-                        I agree to the terms and conditions
+                        I agree to the volunteer code of conduct and terms
                     </label>
                 </div>
                 <button type="submit" class="submit-btn">
@@ -346,7 +453,6 @@
         </div>
     </div>
 
-    
-    <script src="/javascripts/scriptvolunteering.js"></script>
+    <script src="js/scriptvolunteering.js"></script>
 </body>
-</html> 
+</html>

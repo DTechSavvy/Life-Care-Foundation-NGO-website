@@ -1,719 +1,852 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>Life Care Foundations</title>
-        <link rel="stylesheet" href="style.css" />
-        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css">
-        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css">
-        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.css" />
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-        <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
- 
-    </head>
-    <body>
-         <div id="splash">
-            <img src="images/Home/sliders/Screenshot_2025-04-23_142148-removebg-preview.png" alt="Life Care Foundation" />
-            <h1 class="fade-in-text">Welcome to Life Care Foundation</h1>
-            <p class="fade-in-sub">"Empowering Lives, Enriching Futures."</p>
-          </div>
-        
-          <script>
-            window.addEventListener("load", () => {
-  setTimeout(() => {
-    document.getElementById("splash").style.display = "none";
-    document.getElementById("main-content").style.display = "block";
-  }, 13000); // 3 seconds
-});
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Life Care Foundation | Empowering Lives, Enriching Futures</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+<body>
+    <!-- Splash Screen -->
+    <div id="splash" onclick="dismissSplash()">
+        <img src="images/gallery/Screenshot_2025-04-23_142148-removebg-preview.png" alt="Life Care Foundation" />
+        <h1 class="fade-in-text">Welcome to Life Care Foundation</h1>
+        <p class="fade-in-sub">"Empowering Lives, Enriching Futures."</p>
+        <button type="button" class="splash-skip" onclick="dismissSplash()">Enter Website &rarr;</button>
+    </div>
 
-          </script>
-        <!-- Content -->
-         <div class="fullcontainer banner" id="homesection">
-        <header>
-          <div class="container"> 
-             <div class="logo">
-             <img src="/images/gallery/logo-removebg.png" alt="NGO logo" />
-                </div>
-                <!-- Include GSAP -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
-<script>
-    document.addEventListener("DOMContentLoaded", function () {
-        gsap.from(".logo img", {
-            opacity: 0,
-            scale: 0.8,
-            rotate: -15,
-            duration: 1.2,
-            ease: "power2.out"
-        });
-
-        gsap.to(".logo img", {
-            y: 10,
-            repeat: -1,
-            yoyo: true,
-            duration: 2,
-            ease: "sine.inOut"
-        });
-
-        document.querySelector(".logo img").addEventListener("mouseenter", function () {
-            gsap.to(this, { rotate: 10, duration: 0.3, ease: "power2.out" });
-        });
-
-        document.querySelector(".logo img").addEventListener("mouseleave", function () {
-            gsap.to(this, { rotate: 0, duration: 0.3, ease: "power2.out" });
-        });
-    });
-</script>
-
-
-                 <nav>
-                <ul>
-                  <li>
-                    <a href="#homesection">Home</a>
-                  </li>
-                  <li>
-                    <a href="#programssection">Campaign</a>
-                  </li>
-                  <li>
-                    <a href="#educationsection">Education</a>
-                  </li>
-                  <li>
-                    <a href="news.html">News</a>
-                  </li>
-                </ul>
-             </nav>
-           </div>
-        </header>
-
-        <div class="swiper">
-          <div class="swiper-wrapper">
-      
-            <!-- Slide 1 -->
-            <div class="swiper-slide">
-              <img src="/images/Home/sliders/slide 1.jpg" alt="Slide 1">
-              <div class="slide-content">
-                <h1>Together We Can Save Lives</h1>
-                <p>Join us in our mission to bring hope and change.</p>
-                <a href="donationpage.html">Donate Now</a>
-              </div>
-            </div>
-      
-            <!-- Slide 2 -->
-            <div class="swiper-slide">
-              <img src="/images/Home/sliders/slide 2.jpg" alt="Slide 2">
-              <div class="slide-content">
-                <h1>Empowering Communities</h1>
-                <p>Together, we can make a difference.</p>
-                <a href="about us.html">Learn More</a>
-              </div>
-            </div>
-      
-            <!-- Slide 3 -->
-            <div class="swiper-slide">
-              <img src="/images/Home/sliders/Slide 3.jpg" alt="Slide 3">
-              <div class="slide-content">
-                <h1>Education for All</h1>
-                <p>Support education initiatives to brighten futures.</p>
-                <a href="#education">Support Us</a>
-              </div>
-            </div>
-      
-            <!-- Slide 4 -->
-            <div class="swiper-slide">
-              <img src="/images/Home/sliders/slide 4.jpg" alt="Slide 4">
-              <div class="slide-content">
-                <h1>Bringing Hope</h1>
-                <p>Be the reason someone smiles today.</p>
-                <a href="#gallery">Explore Gallery</a>
-              </div>
-            </div>
-      
-          </div>
-      
-          <!-- Pagination and Navigation -->
-          <div class="swiper-pagination"></div>
-          <div class="swiper-button-next"></div>
-          <div class="swiper-button-prev"></div>
-        </div>
-      
-        <!-- Include Swiper JS -->
-        <script src="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.js"></script>
-        <script>
-          const mainSwiper = new Swiper('.swiper', {
-            loop: true, // Enable infinite loop
-            autoplay: {
-              delay: 3000,
-              disableOnInteraction: false,
-            },
-            pagination: {
-              el: '.swiper-pagination',
-              clickable: true,
-            },
-            navigation: {
-              nextEl: '.swiper-button-next',
-              prevEl: '.swiper-button-prev',
-            },
-            effect: 'fade', // Beautiful fade transition
-            fadeEffect: {
-              crossFade: true,
-            },
-          });
-        </script>
-         </div>
-
-
-         <section class="fullcontainer" id="activitysection" style="background-color: rgba(245, 245, 245, 0.6); border: 1px solid black;">
-          <div class="container">
-              <h2 class="sectionTitle">Activity</h2>
-              <p>
-                "True service is not about how much you give, but how much love and care you put into giving.It's about creating ripples of hope, transforming communities, and inspiring others to join hands in building a better world for all."
-              </p>
-              <div class="cards">
-                  <div class="donationbox">
-                      <div class="title">Give donation</div>
-                      <p>
-                          "Your generosity today empowers dreams for tomorrow. Make a difference with your donation."
-                      </p>
-                      <a href="donationpage.html"><button>Donate now</button></a>
-                  </div>
-      
-                  <div class="volunteerbox">
-                      <div class="title">Volunteer</div>
-                      <p>
-                          "Join us in making a positive change. Volunteer and be the light in someone’s life."
-                      </p>
-                      <a href="volunteeringpage.html"><button>Become a volunteer</button></a>
-                  </div>
-      
-                  <div class="eventsbox">
-                      <div class="title">Events</div>
-                      <p>
-                          "Creating lasting memories through meaningful moments. Join our next event."
-                      </p>
-                      <a href="#event-calendar"><button>Read more</button></a>
-                  </div>
-      
-                  <div class="supportbox">
-                      <div class="title">Support</div>
-                      <p>
-                          "Got questions? Need support? We’re here to help. Reach out to us anytime."
-                      </p>
-                      <a href="contact us.html"><button>Contact us</button></a>
-                  </div>
-              </div>
-          </div>
-      </section>
-      <!--about section ends here-->
-      <section class="programs" id="programssection">
-        <div class="container">
-            <h2 class="sectionTitle">Programs</h2>
-            <div class="swiper programs-slider">
-                <div class="swiper-wrapper">
-    
-                    <!-- Slide 1 -->
-                    <div class="swiper-slide">
-                        <div class="box">
-                            <div class="cardimage"></div>
-                            <div class="programtitle">Education to every child</div>
-                            <div class="donationcount">
-                                Goal: <span>₹700000</span> | Raised: <span class="fund-raised">$450,000</span>
-                            </div>
-                            <div class="progress-container">
-                                <div class="progress-bar" data-raised="450000" data-goal="700000"></div>
-                                <span class="progress-text">0%</span>
-                            </div>
-                            <a href="donationpage.html">
-                            <button>Donate now</button>
-                            </a>
-                        </div>
-                    </div>
-    
-                    <!-- Slide 2 -->
-                    <div class="swiper-slide">
-                        <div class="box">
-                            <div class="cardimage"></div>
-                            <div class="programtitle">Make life easier for them</div>
-                            <div class="donationcount">
-                                Goal: <span>₹200000</span> | Raised: <span class="fund-raised">$450,000</span>
-                            </div>
-                            <div class="progress-container">
-                                <div class="progress-bar" data-raised="50000" data-goal="200000"></div>
-                                <span class="progress-text">0%</span>
-                            </div>
-                            <a href="donationpage.html">
-                                <button>Donate now</button>
-                                </a>
-                        </div>
-                    </div>
-    
-                    <!-- Slide 3 -->
-                    <div class="swiper-slide">
-                        <div class="box">
-                            <div class="cardimage"></div>
-                            <div class="programtitle">Dedicating to helping kids</div>
-                            <div class="donationcount">
-                                Goal: <span>₹350000</span> | Raised: <span class="fund-raised">100000</span>
-                            </div>
-                            <div class="progress-container">
-                                <div class="progress-bar" data-raised="100000" data-goal="350000"></div>
-                                <span class="progress-text">0%</span>
-                            </div>
-                            <a href="donationpage.html">
-                                <button>Donate now</button>
-                                </a>
-                        </div>
-                    </div>
-    
-                    <!-- Slide 4 -->
-                    <div class="swiper-slide">
-                        <div class="box">
-                            <div class="cardimage"></div>
-                            <div class="programtitle">Clean water for people</div>
-                            <div class="donationcount">
-                                Goal: <span>₹250000</span> | Raised: <span class="fund-raised">60000</span>
-                            </div>
-                            <div class="progress-container">
-                                <div class="progress-bar" data-raised="60000" data-goal="250000"></div>
-                                <span class="progress-text">0%</span>
-                            </div>
-                            <a href="donationpage.html">
-                                <button>Donate now</button>
-                                </a>
-                        </div>
-                    </div>
-    
-                    <!-- Slide 5 -->
-                    <div class="swiper-slide">
-                        <div class="box">
-                            <div class="cardimage"></div>
-                            <div class="programtitle">Family support program</div>
-                            <div class="donationcount">
-                                Goal: <span>₹200000</span> | Raised: <span class="fund-raised">40000</span>
-                            </div>
-                            <div class="progress-container">
-                                <div class="progress-bar" data-raised="40000" data-goal="200000"></div>
-                                <span class="progress-text">0%</span>
-                            </div>
-                            <a href="donationpage.html">
-                                <button>Donate now</button>
-                                </a>
-                        </div>
-                    </div>
-    
-                    <!-- Slide 6 -->
-                    <div class="swiper-slide">
-                        <div class="box">
-                            <div class="cardimage"></div>
-                            <div class="programtitle">Proper Elderly care</div>
-                            <div class="donationcount">
-                                Goal: <span>₹500000</span> | Raised: <span class="fund-raised">60000</span>
-                            </div>
-                            <div class="progress-container">
-                                <div class="progress-bar" data-raised="65000" data-goal="500000"></div>
-                                <span class="progress-text">0%</span>
-                            </div>
-                            <a href="donationpage.html">
-                                <button>Donate now</button>
-                                </a>
-                        </div>
-                    </div>
-    
-                    <!-- Slide 7 -->
-                    <div class="swiper-slide">
-                        <div class="box">
-                            <div class="cardimage"></div>
-                            <div class="programtitle">Sponsor an orphan child</div>
-                            <div class="donationcount">
-                                Goal: <span>₹200000</span> | Raised: <span class="fund-raised">450000</span>
-                            </div>
-                            <div class="progress-container">
-                                <div class="progress-bar" data-raised="200000" data-goal="450000"></div>
-                                <span class="progress-text">0%</span>
-                            </div>
-                            <a href="donationpage.html">
-                                <button>Donate now</button>
-                                </a>
-                        </div>
-                    </div>
-    
-                </div>
-    
-                <!-- Pagination & Navigation -->
-                <div class="swiper-pagination"></div>
-                <div class="swiper-button-next"></div>
-                <div class="swiper-button-prev"></div>
-            </div>
-        </div>
-    </section>
-    
-    <!-- Swiper JS -->
-    <script src="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.js"></script>
     <script>
-    document.addEventListener("DOMContentLoaded", function () {
-    var swiper = new Swiper('.programs-slider', {
-        slidesPerView: 4,
-        spaceBetween: 20,
-        loop: false,
-        autoplay: {
-            delay: 2500,
-            disableOnInteraction: false,
-        },
-        navigation: {
-            nextEl: '.swiper-button-next',
-            prevEl: '.swiper-button-prev',
-        },
-        pagination: {
-            el: '.swiper-pagination',
-            clickable: true,
-        },
-        breakpoints: {
-            1200: { slidesPerView: 4 },
-            1024: { slidesPerView: 3 },
-            768: { slidesPerView: 2 },
-            480: { slidesPerView: 1 }
+        function dismissSplash() {
+            const splash = document.getElementById("splash");
+            if (splash) {
+                splash.classList.add("hidden");
+                sessionStorage.setItem("welcomeShown", "true");
+            }
         }
-    });
-
-    // Fix manual navigation returning to first slides
-    document.querySelector(".swiper-button-next").addEventListener("click", function () {
-        if (swiper.isEnd) {
-            swiper.slideTo(0, 500);
+        if (sessionStorage.getItem("welcomeShown")) {
+            document.getElementById("splash").classList.add("hidden");
+        } else {
+            window.addEventListener("load", () => {
+                setTimeout(dismissSplash, 1800);
+            });
         }
-    });
-
-    document.querySelector(".swiper-button-prev").addEventListener("click", function () {
-        if (swiper.isBeginning) {
-            swiper.slideTo(swiper.slides.length - 4, 500);
-        }
-    });
-
-    // ✅ Update Progress Bars & Fund Raised
-    document.querySelectorAll('.progress-bar').forEach(bar => {
-        let raised = parseInt(bar.getAttribute("data-raised"));
-        let goal = parseInt(bar.getAttribute("data-goal"));
-        let percentage = Math.round((raised / goal) * 100);
-
-        bar.style.width = percentage + "%";
-
-        // Selecting the correct text element (outside the bar)
-        let textElement = bar.parentElement.querySelector(".progress-text");
-        if (textElement) {
-            textElement.textContent = percentage + "% Raised";
-        }
-
-        // ✅ Update Fund Raised Amount
-        let fundRaisedElement = bar.closest(".box").querySelector(".fund-raised");
-        if (fundRaisedElement) {
-            fundRaisedElement.textContent = "₹" + raised.toLocaleString();
-        }
-    });
-});
-
     </script>
-       
-     <!--programsection ends here-->
 
-    <!--education section starts here-->
-    <section class="education" id="educationsection">
-
-      <video autoplay muted loop class="videoPlayer">
-        <source src="/images/Home/education/childrens1.mp4" type="video/mp4">
-        your browser does not support HTML5 video
-      </video>
-      <div class="container">
-        <div class="sectionTitle">Education</div>
-        <div class="educationcontainer">
-          <h3>
-            Education is esssential for <br>
-            <strong>BETTER FUTURE</strong>
-          </h3>
-          <p>
-            "Education is the most powerful tool we possess, transforming lives and futures with every lesson learned. It opens doors to endless opportunities, empowering individuals to break free from the chains of ignorance and poverty. By nurturing young minds today, we build a brighter, more compassionate world for tomorrow."
-          </p>
-          <a href="/donationpage.html">
-          <button>Donate now</button></a>
+    <!-- Header -->
+    <header id="mainHeader">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="images/gallery/logo-removebg.png" alt="Life Care Foundation Logo" />
+            </a>
+            <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+                <i class="fas fa-bars"></i>
+            </button>
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="features.html">Features</a></li>
+                    <li><a href="news.html">News</a></li>
+                    <li><a href="volunteeringpage.html">Volunteer</a></li>
+                    <li><a href="About us.html">About Us</a></li>
+                    <li><a href="contact us.html">Contact Us</a></li>
+                    <li><a href="donationpage.html" class="nav-donate-btn"><i class="fas fa-heart"></i> Donate Now</a></li>
+                </ul>
+            </nav>
         </div>
-      </div>
+    </header>
+
+    <!-- Hero Banner Slider -->
+    <div class="fullcontainer banner" id="homesection">
+        <div class="swiper hero-swiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <img src="images/gallery/slide 1.jpg" alt="Together We Can Save Lives">
+                    <div class="slide-content">
+                        <span class="hero-eyebrow">Life Care Foundation</span>
+                        <h1>Together We Can <span class="highlight-text">Save Lives</span></h1>
+                        <p>Join us in our mission to bring hope, nourishment, and opportunity to underserved communities.</p>
+                        <a href="donationpage.html"><i class="fas fa-heart"></i> Donate Now</a>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <img src="images/gallery/slide 2.jpg" alt="Empowering Communities">
+                    <div class="slide-content">
+                        <span class="hero-eyebrow">Sustainable Growth</span>
+                        <h1>Empowering <span class="highlight-text">Communities</span></h1>
+                        <p>Building sustainable livelihoods, clean water systems, and resilient futures together.</p>
+                        <a href="About us.html"><i class="fas fa-arrow-right"></i> Learn More</a>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <img src="images/gallery/Slide 3.jpg" alt="Education for All">
+                    <div class="slide-content">
+                        <span class="hero-eyebrow">Brighter Tomorrows</span>
+                        <h1>Education <span class="highlight-text">for All</span></h1>
+                        <p>Support digital classrooms and school kits that brighten young minds across India.</p>
+                        <a href="#educationsection"><i class="fas fa-graduation-cap"></i> Support Education</a>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <img src="images/gallery/slide 4.jpg" alt="Bringing Hope">
+                    <div class="slide-content">
+                        <span class="hero-eyebrow">Measurable Impact</span>
+                        <h1>Bringing Hope <span class="highlight-text">&amp; Action</span></h1>
+                        <p>Discover how our transparent field programs create lasting community impact.</p>
+                        <a href="features.html"><i class="fas fa-sparkles"></i> Explore Features</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="swiper-pagination hero-pagination"></div>
+            <button type="button" class="hero-prev" aria-label="Previous slide"><i class="fas fa-chevron-left"></i></button>
+            <button type="button" class="hero-next" aria-label="Next slide"><i class="fas fa-chevron-right"></i></button>
+        </div>
+    </div>
+
+    <!-- Activity Section -->
+    <section class="fullcontainer" id="activitysection">
+        <div class="container">
+            <h2 class="sectionTitle">How We Serve</h2>
+            <p class="sectionSubtitle">
+                "True service is not about how much you give, but how much love and care you put into giving. It's about creating ripples of hope and inspiring others to build a better world for all."
+            </p>
+            <div class="cards">
+                <div class="donationbox">
+                    <div class="activity-icon"><i class="fas fa-hand-holding-heart"></i></div>
+                    <div class="title">Give Donation</div>
+                    <p>Your generosity today empowers dreams for tomorrow. Every rupee is tracked for real ground impact.</p>
+                    <a href="donationpage.html"><button type="button">Donate Now</button></a>
+                </div>
+
+                <div class="volunteerbox">
+                    <div class="activity-icon"><i class="fas fa-users"></i></div>
+                    <div class="title">Volunteer</div>
+                    <p>Join 10,000+ changemakers in the field. Share your time, skills, and compassion where it matters most.</p>
+                    <a href="volunteeringpage.html"><button type="button">Become a Volunteer</button></a>
+                </div>
+
+                <div class="eventsbox">
+                    <div class="activity-icon"><i class="fas fa-calendar-alt"></i></div>
+                    <div class="title">Events</div>
+                    <p>Be part of community drives, empowerment workshops, and health camps happening near you.</p>
+                    <a href="#event-calendar"><button type="button">View Events</button></a>
+                </div>
+
+                <div class="supportbox">
+                    <div class="activity-icon"><i class="fas fa-headset"></i></div>
+                    <div class="title">Support</div>
+                    <p>Have questions or want to partner with Life Care Foundation? Our team is always ready to connect.</p>
+                    <a href="contact us.html"><button type="button">Contact Us</button></a>
+                </div>
+            </div>
+        </div>
     </section>
-    <!--education section ends here-->
-    <!--timer section starts-->
+
+    <!-- Programs Section -->
+    <section class="programs" id="programssection">
+        <div class="container">
+            <h2 class="sectionTitle">Our Programs</h2>
+            <p class="sectionSubtitle">Explore our active field initiatives and track live community fundraising progress.</p>
+
+            <div class="programs-slider-wrap">
+                <div class="swiper programs-slider">
+                    <div class="swiper-wrapper">
+                        <!-- Slide 1 -->
+                        <div class="swiper-slide">
+                            <div class="box">
+                                <div class="cardimage">
+                                    <img src="images/hd/edu-program.jpg" alt="Education to every child">
+                                    <span class="program-tag">Education</span>
+                                </div>
+                                <div class="program-body">
+                                    <div class="programtitle">Education to Every Child</div>
+                                    <p class="program-desc">Providing school kits, bilingual digital tools, and community mentors across 50 rural hubs.</p>
+                                    <div class="program-progress-wrap">
+                                        <div class="progress-header">
+                                            <span>Progress</span>
+                                            <span class="progress-text">64% Raised</span>
+                                        </div>
+                                        <div class="progress-container">
+                                            <div class="progress-bar" data-raised="450000" data-goal="700000"></div>
+                                        </div>
+                                        <div class="donationcount">
+                                            <span>Raised: <span class="fund-raised">₹4,50,000</span></span>
+                                            <span>Goal: ₹7,00,000</span>
+                                        </div>
+                                    </div>
+                                    <a class="donate-link" href="donationpage.html?campaign=Education%20for%20All">
+                                        <button type="button">Donate Now</button>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slide 2 -->
+                        <div class="swiper-slide">
+                            <div class="box">
+                                <div class="cardimage">
+                                    <img src="images/hd/food-security.jpg" alt="Daily Nutrition & Food Security">
+                                    <span class="program-tag">Nutrition</span>
+                                </div>
+                                <div class="program-body">
+                                    <div class="programtitle">Daily Nutrition &amp; Meals</div>
+                                    <p class="program-desc">Delivering hot, balanced mid-day meals and ration kits to low-income families and children.</p>
+                                    <div class="program-progress-wrap">
+                                        <div class="progress-header">
+                                            <span>Progress</span>
+                                            <span class="progress-text">75% Raised</span>
+                                        </div>
+                                        <div class="progress-container">
+                                            <div class="progress-bar" data-raised="150000" data-goal="200000"></div>
+                                        </div>
+                                        <div class="donationcount">
+                                            <span>Raised: <span class="fund-raised">₹1,50,000</span></span>
+                                            <span>Goal: ₹2,00,000</span>
+                                        </div>
+                                    </div>
+                                    <a class="donate-link" href="donationpage.html?campaign=Food%20Security%20Program">
+                                        <button type="button">Donate Now</button>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slide 3 -->
+                        <div class="swiper-slide">
+                            <div class="box">
+                                <div class="cardimage">
+                                    <img src="images/hd/orphan-support.jpg" alt="Dedicated Child Care & Shelter">
+                                    <span class="program-tag">Child Welfare</span>
+                                </div>
+                                <div class="program-body">
+                                    <div class="programtitle">Dedicated Child Care</div>
+                                    <p class="program-desc">Safe learning centers, creative workshops, and holistic care for orphaned and vulnerable kids.</p>
+                                    <div class="program-progress-wrap">
+                                        <div class="progress-header">
+                                            <span>Progress</span>
+                                            <span class="progress-text">57% Raised</span>
+                                        </div>
+                                        <div class="progress-container">
+                                            <div class="progress-bar" data-raised="200000" data-goal="350000"></div>
+                                        </div>
+                                        <div class="donationcount">
+                                            <span>Raised: <span class="fund-raised">₹2,00,000</span></span>
+                                            <span>Goal: ₹3,50,000</span>
+                                        </div>
+                                    </div>
+                                    <a class="donate-link" href="donationpage.html?campaign=Sponsor%20a%20Child">
+                                        <button type="button">Donate Now</button>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slide 4 -->
+                        <div class="swiper-slide">
+                            <div class="box">
+                                <div class="cardimage">
+                                    <img src="images/hd/solar-village.jpg" alt="Clean Water & Solar Villages">
+                                    <span class="program-tag">Clean Water</span>
+                                </div>
+                                <div class="program-body">
+                                    <div class="programtitle">Clean Water &amp; Solar Villages</div>
+                                    <p class="program-desc">Installing solar-powered water filtration kiosks and green energy infrastructure in rural belts.</p>
+                                    <div class="program-progress-wrap">
+                                        <div class="progress-header">
+                                            <span>Progress</span>
+                                            <span class="progress-text">68% Raised</span>
+                                        </div>
+                                        <div class="progress-container">
+                                            <div class="progress-bar" data-raised="170000" data-goal="250000"></div>
+                                        </div>
+                                        <div class="donationcount">
+                                            <span>Raised: <span class="fund-raised">₹1,70,000</span></span>
+                                            <span>Goal: ₹2,50,000</span>
+                                        </div>
+                                    </div>
+                                    <a class="donate-link" href="donationpage.html?campaign=Clean%20Water%20Initiative">
+                                        <button type="button">Donate Now</button>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slide 5 -->
+                        <div class="swiper-slide">
+                            <div class="box">
+                                <div class="cardimage">
+                                    <img src="images/hd/women-empowerment.jpg" alt="Women & Family Empowerment">
+                                    <span class="program-tag">Livelihoods</span>
+                                </div>
+                                <div class="program-body">
+                                    <div class="programtitle">Women &amp; Family Support</div>
+                                    <p class="program-desc">Skill cooperatives, tailoring workshops, and micro-grants helping families achieve financial dignity.</p>
+                                    <div class="program-progress-wrap">
+                                        <div class="progress-header">
+                                            <span>Progress</span>
+                                            <span class="progress-text">85% Raised</span>
+                                        </div>
+                                        <div class="progress-container">
+                                            <div class="progress-bar" data-raised="255000" data-goal="300000"></div>
+                                        </div>
+                                        <div class="donationcount">
+                                            <span>Raised: <span class="fund-raised">₹2,55,000</span></span>
+                                            <span>Goal: ₹3,00,000</span>
+                                        </div>
+                                    </div>
+                                    <a class="donate-link" href="donationpage.html?campaign=Women%20Empowerment">
+                                        <button type="button">Donate Now</button>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slide 6 -->
+                        <div class="swiper-slide">
+                            <div class="box">
+                                <div class="cardimage">
+                                    <img src="images/hd/disaster-relief.jpg" alt="Healthcare & Relief Access">
+                                    <span class="program-tag">Healthcare</span>
+                                </div>
+                                <div class="program-body">
+                                    <div class="programtitle">Medical &amp; Relief Outreach</div>
+                                    <p class="program-desc">Mobile clinics, essential medicine drives, and rapid emergency relief for vulnerable regions.</p>
+                                    <div class="program-progress-wrap">
+                                        <div class="progress-header">
+                                            <span>Progress</span>
+                                            <span class="progress-text">60% Raised</span>
+                                        </div>
+                                        <div class="progress-container">
+                                            <div class="progress-bar" data-raised="300000" data-goal="500000"></div>
+                                        </div>
+                                        <div class="donationcount">
+                                            <span>Raised: <span class="fund-raised">₹3,00,000</span></span>
+                                            <span>Goal: ₹5,00,000</span>
+                                        </div>
+                                    </div>
+                                    <a class="donate-link" href="donationpage.html?campaign=Healthcare%20Access">
+                                        <button type="button">Donate Now</button>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slide 7 -->
+                        <div class="swiper-slide">
+                            <div class="box">
+                                <div class="cardimage">
+                                    <img src="images/hd/donate-hero.jpg" alt="Sponsor an Orphan Child">
+                                    <span class="program-tag">Sponsorship</span>
+                                </div>
+                                <div class="program-body">
+                                    <div class="programtitle">Sponsor an Orphan Child</div>
+                                    <p class="program-desc">Annual tuition, school uniforms, nutrition, and healthcare coverage for a deserving child.</p>
+                                    <div class="program-progress-wrap">
+                                        <div class="progress-header">
+                                            <span>Progress</span>
+                                            <span class="progress-text">58% Raised</span>
+                                        </div>
+                                        <div class="progress-container">
+                                            <div class="progress-bar" data-raised="260000" data-goal="450000"></div>
+                                        </div>
+                                        <div class="donationcount">
+                                            <span>Raised: <span class="fund-raised">₹2,60,000</span></span>
+                                            <span>Goal: ₹4,50,000</span>
+                                        </div>
+                                    </div>
+                                    <a class="donate-link" href="donationpage.html?campaign=Education%20for%20All">
+                                        <button type="button">Donate Now</button>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-pagination programs-pagination"></div>
+                </div>
+
+                <button type="button" class="programs-prev" aria-label="Previous program"><i class="fas fa-chevron-left"></i></button>
+                <button type="button" class="programs-next" aria-label="Next program"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Video Section -->
+    <section class="education" id="educationsection">
+        <video autoplay muted loop playsinline class="videoPlayer">
+            <source src="video/childrens1.mp4" type="video/mp4">
+            Your browser does not support HTML5 video.
+        </video>
+        <div class="container">
+            <h2 class="sectionTitle">Education</h2>
+            <div class="educationcontainer">
+                <h3>
+                    Education is essential for <br>
+                    <strong>BETTER FUTURE</strong>
+                </h3>
+                <p>
+                    "Education is the most powerful tool we possess, transforming lives and futures with every lesson learned. It opens doors to endless opportunities, empowering young minds to break free from poverty and build a compassionate tomorrow."
+                </p>
+                <a href="donationpage.html?campaign=Education%20for%20All">
+                    <button type="button">Donate Now</button>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Upcoming Events Section -->
     <section id="event-calendar">
         <div class="container">
             <h2 class="sectionTitle">Upcoming Events</h2>
-    
+            <p class="sectionSubtitle">Join our upcoming workshops, health drives, and volunteer briefings across Maharashtra and beyond.</p>
+
             <div class="event-grid">
                 <!-- Event 1 -->
                 <div class="event-card">
-                    <h3 class="event-title">
-                        <a href="/volunteeringpage.html" class="event-link">Initial Volunteer Briefing</a>
-                    </h3>
-                    <p class="event-summary">Join us for an introductory session to help volunteers get started on their journey of making a difference!</p>
-                    <p class="event-date">📅 April 14, 2025 | 🕗 08:00 AM</p>
-                    <time class="event-timer" data-date="2025-04-14T08:00:00">
-                        <div class="time-box"><span class="days">DD</span><small>Days</small></div>
-                        <div class="time-box"><span class="hours">HH</span><small>Hours</small></div>
-                        <div class="time-box"><span class="minutes">MM</span><small>Mins</small></div>
-                        <div class="time-box"><span class="seconds">SS</span><small>Secs</small></div>
-                    </time>
+                    <div>
+                        <span class="event-badge">Orientation</span>
+                        <h3 class="event-title">
+                            <a href="volunteeringpage.html">Initial Volunteer Briefing</a>
+                        </h3>
+                        <p class="event-summary">Introductory onboarding session to help new volunteers choose field tracks and start creating change.</p>
+                        <div class="event-meta">
+                            <span><i class="far fa-calendar-alt"></i> January 18, 2027 | 09:00 AM</span>
+                            <span><i class="fas fa-map-marker-alt"></i> Navi Mumbai Community Hub</span>
+                        </div>
+                    </div>
+                    <div>
+                        <time class="event-timer" data-date="2027-01-18T09:00:00">
+                            <div class="time-box"><span class="days">00</span><small>Days</small></div>
+                            <div class="time-box"><span class="hours">00</span><small>Hours</small></div>
+                            <div class="time-box"><span class="minutes">00</span><small>Mins</small></div>
+                            <div class="time-box"><span class="seconds">00</span><small>Secs</small></div>
+                        </time>
+                        <a href="volunteeringpage.html" class="event-cta">Register Now &rarr;</a>
+                    </div>
                 </div>
-    
+
                 <!-- Event 2 -->
                 <div class="event-card">
-                    <h3 class="event-title">
-                        <a href="/volunteeringpage.html" class="event-link">Empowerment Workshop</a>
-                    </h3>
-                    <p class="event-summary">A powerful session focused on skill development, self-confidence, and leadership training.</p>
-                    <p class="event-date">📅 May 20, 2025 | 🕙 10:30 AM</p>
-                    <time class="event-timer" data-date="2025-05-20T10:30:00">
-                        <div class="time-box"><span class="days">DD</span><small>Days</small></div>
-                        <div class="time-box"><span class="hours">HH</span><small>Hours</small></div>
-                        <div class="time-box"><span class="minutes">MM</span><small>Mins</small></div>
-                        <div class="time-box"><span class="seconds">SS</span><small>Secs</small></div>
-                    </time>
+                    <div>
+                        <span class="event-badge">Skill Building</span>
+                        <h3 class="event-title">
+                            <a href="volunteeringpage.html">Women Empowerment Workshop</a>
+                        </h3>
+                        <p class="event-summary">Hands-on session focused on digital bookkeeping, tailoring entrepreneurship, and self-confidence.</p>
+                        <div class="event-meta">
+                            <span><i class="far fa-calendar-alt"></i> February 14, 2027 | 10:30 AM</span>
+                            <span><i class="fas fa-map-marker-alt"></i> Panvel Women Co-op Center</span>
+                        </div>
+                    </div>
+                    <div>
+                        <time class="event-timer" data-date="2027-02-14T10:30:00">
+                            <div class="time-box"><span class="days">00</span><small>Days</small></div>
+                            <div class="time-box"><span class="hours">00</span><small>Hours</small></div>
+                            <div class="time-box"><span class="minutes">00</span><small>Mins</small></div>
+                            <div class="time-box"><span class="seconds">00</span><small>Secs</small></div>
+                        </time>
+                        <a href="volunteeringpage.html" class="event-cta">Register Now &rarr;</a>
+                    </div>
                 </div>
-    
+
                 <!-- Event 3 -->
                 <div class="event-card">
-                    <h3 class="event-title">
-                        <a href="/volunteeringpage.html" class="event-link">Awareness Campaign</a>
-                    </h3>
-                    <p class="event-summary">Raising awareness on crucial social issues and promoting meaningful action.</p>
-                    <p class="event-date">📅 June 10, 2025 | 🕘 09:00 AM</p>
-                    <time class="event-timer" data-date="2025-06-10T09:00:00">
-                        <div class="time-box"><span class="days">DD</span><small>Days</small></div>
-                        <div class="time-box"><span class="hours">HH</span><small>Hours</small></div>
-                        <div class="time-box"><span class="minutes">MM</span><small>Mins</small></div>
-                        <div class="time-box"><span class="seconds">SS</span><small>Secs</small></div>
-                    </time>
+                    <div>
+                        <span class="event-badge">Healthcare</span>
+                        <h3 class="event-title">
+                            <a href="volunteeringpage.html">Rural Health &amp; Vision Camp</a>
+                        </h3>
+                        <p class="event-summary">Free diagnostic checkups, eye screenings, and nutrition counseling led by partner physicians.</p>
+                        <div class="event-meta">
+                            <span><i class="far fa-calendar-alt"></i> March 12, 2027 | 08:30 AM</span>
+                            <span><i class="fas fa-map-marker-alt"></i> Raigad District Primary School</span>
+                        </div>
+                    </div>
+                    <div>
+                        <time class="event-timer" data-date="2027-03-12T08:30:00">
+                            <div class="time-box"><span class="days">00</span><small>Days</small></div>
+                            <div class="time-box"><span class="hours">00</span><small>Hours</small></div>
+                            <div class="time-box"><span class="minutes">00</span><small>Mins</small></div>
+                            <div class="time-box"><span class="seconds">00</span><small>Secs</small></div>
+                        </time>
+                        <a href="volunteeringpage.html" class="event-cta">Register Now &rarr;</a>
+                    </div>
                 </div>
-    
+
                 <!-- Event 4 -->
                 <div class="event-card">
-                    <h3 class="event-title">
-                        <a href="/volunteeringpage.html" class="event-link">Inspire and Inform Summit</a>
-                    </h3>
-                    <p class="event-summary">A high-energy conference designed to inspire and educate individuals on leadership and innovation.</p>
-                    <p class="event-date">📅 July 05, 2025 | 🕦 11:45 AM</p>
-                    <time class="event-timer" data-date="2025-07-05T11:45:00">
-                        <div class="time-box"><span class="days">DD</span><small>Days</small></div>
-                        <div class="time-box"><span class="hours">HH</span><small>Hours</small></div>
-                        <div class="time-box"><span class="minutes">MM</span><small>Mins</small></div>
-                        <div class="time-box"><span class="seconds">SS</span><small>Secs</small></div>
-                    </time>
+                    <div>
+                        <span class="event-badge">Environment</span>
+                        <h3 class="event-title">
+                            <a href="volunteeringpage.html">Clean Water &amp; Green Drive</a>
+                        </h3>
+                        <p class="event-summary">Community water quality testing workshop and 1,500-sapling plantation across local watersheds.</p>
+                        <div class="event-meta">
+                            <span><i class="far fa-calendar-alt"></i> April 22, 2027 | 07:30 AM</span>
+                            <span><i class="fas fa-map-marker-alt"></i> Kharghar Eco Park Belt</span>
+                        </div>
+                    </div>
+                    <div>
+                        <time class="event-timer" data-date="2027-04-22T07:30:00">
+                            <div class="time-box"><span class="days">00</span><small>Days</small></div>
+                            <div class="time-box"><span class="hours">00</span><small>Hours</small></div>
+                            <div class="time-box"><span class="minutes">00</span><small>Mins</small></div>
+                            <div class="time-box"><span class="seconds">00</span><small>Secs</small></div>
+                        </time>
+                        <a href="volunteeringpage.html" class="event-cta">Register Now &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Event 5 -->
+                <div class="event-card">
+                    <div>
+                        <span class="event-badge">Education</span>
+                        <h3 class="event-title">
+                            <a href="volunteeringpage.html">Back-to-School Kit Distribution</a>
+                        </h3>
+                        <p class="event-summary">Packing and delivering 1,200 backpacks, solar study lamps, and textbooks before the new school term.</p>
+                        <div class="event-meta">
+                            <span><i class="far fa-calendar-alt"></i> May 18, 2027 | 09:30 AM</span>
+                            <span><i class="fas fa-map-marker-alt"></i> Thane &amp; Palghar Clusters</span>
+                        </div>
+                    </div>
+                    <div>
+                        <time class="event-timer" data-date="2027-05-18T09:30:00">
+                            <div class="time-box"><span class="days">00</span><small>Days</small></div>
+                            <div class="time-box"><span class="hours">00</span><small>Hours</small></div>
+                            <div class="time-box"><span class="minutes">00</span><small>Mins</small></div>
+                            <div class="time-box"><span class="seconds">00</span><small>Secs</small></div>
+                        </time>
+                        <a href="volunteeringpage.html" class="event-cta">Register Now &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Event 6 -->
+                <div class="event-card">
+                    <div>
+                        <span class="event-badge">Annual Summit</span>
+                        <h3 class="event-title">
+                            <a href="volunteeringpage.html">Inspire &amp; Inform Summit 2027</a>
+                        </h3>
+                        <p class="event-summary">Our flagship annual gathering uniting youth leaders, educators, donors, and social innovators.</p>
+                        <div class="event-meta">
+                            <span><i class="far fa-calendar-alt"></i> June 20, 2027 | 11:00 AM</span>
+                            <span><i class="fas fa-map-marker-alt"></i> Mumbai Civic Auditorium</span>
+                        </div>
+                    </div>
+                    <div>
+                        <time class="event-timer" data-date="2027-06-20T11:00:00">
+                            <div class="time-box"><span class="days">00</span><small>Days</small></div>
+                            <div class="time-box"><span class="hours">00</span><small>Hours</small></div>
+                            <div class="time-box"><span class="minutes">00</span><small>Mins</small></div>
+                            <div class="time-box"><span class="seconds">00</span><small>Secs</small></div>
+                        </time>
+                        <a href="volunteeringpage.html" class="event-cta">Register Now &rarr;</a>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
-    
-    <script>
-        const sheetURL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vRX7GggxQK4gcZe3pJ9_iNHAIPAtW-1SeKWwVq6VBD2SUAjUAgcCagkCmpHj54uQbrZ_E5kimZEOY0e/pubhtml";
-      
-        fetch(sheetURL)
-          .then(res => res.json())
-          .then(events => {
-            const now = new Date();
-            const upcoming = events.filter(event => {
-              const dateTimeStr = `${event.Date}T${event.Time}:00`;
-              return new Date(dateTimeStr) > now;
-            });
-      
-            const grid = document.querySelector(".event-grid");
-            grid.innerHTML = upcoming.map(event => {
-              const isoDate = `${event.Date}T${event.Time}:00`;
-              return `
-                <div class="event-card">
-                    <h3 class="event-title">
-                        <a href="/volunteeringpage.html" class="event-link">${event.Title}</a>
-                    </h3>
-                    <p class="event-summary">${event.Description}</p>
-                    <p class="event-date">📅 ${event.Date} | 🕗 ${event.Time}</p>
-                    <time class="event-timer" data-date="${isoDate}">
-                        <div class="time-box"><span class="days">DD</span><small>Days</small></div>
-                        <div class="time-box"><span class="hours">HH</span><small>Hours</small></div>
-                        <div class="time-box"><span class="minutes">MM</span><small>Mins</small></div>
-                        <div class="time-box"><span class="seconds">SS</span><small>Secs</small></div>
-                    </time>
-                </div>`;
-            }).join('');
-            updateCountdowns(); // initialize once loaded
-          });
-      
-        function updateCountdowns() {
-          const timers = document.querySelectorAll(".event-timer");
-          timers.forEach(timer => {
-            const eventTime = new Date(timer.getAttribute("data-date")).getTime();
-            const now = new Date().getTime();
-            const timeLeft = eventTime - now;
-      
-            if (timeLeft < 0) {
-              timer.innerHTML = "<span>Event Started</span>";
-              return;
-            }
-      
-            timer.querySelector(".days").textContent = Math.floor(timeLeft / (1000 * 60 * 60 * 24));
-            timer.querySelector(".hours").textContent = Math.floor((timeLeft % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
-            timer.querySelector(".minutes").textContent = Math.floor((timeLeft % (1000 * 60 * 60)) / (1000 * 60));
-            timer.querySelector(".seconds").textContent = Math.floor((timeLeft % (1000 * 60)) / 1000);
-          });
-        }
-      
-        setInterval(updateCountdowns, 1000);
-      </script>
-    <!--Events section ends here-->
 
-    <!--gallery section starts here-->
+    <!-- Gallery Section -->
     <section class="gallery" id="gallery">
         <div class="container">
-            <h2 class="sectionTitle">Gallery</h2> <!-- Section title format fixed -->
-    
+            <h2 class="sectionTitle">Gallery</h2>
+            <p class="sectionSubtitle">Moments of hope, learning, and community partnership captured across our field drives.</p>
+
             <div class="galleryContainer">
                 <div class="item">
-                    <span class="title">Image title</span>
-                    <img src="/images/gallery/1.jpg" alt="Gallery Image 1">
+                    <span class="title">Classroom Learning Drive</span>
+                    <img src="images/gallery/1.jpg" alt="Classroom Learning Drive">
                 </div>
-    
                 <div class="item">
-                    <span class="title">Image title</span>
-                    <img src="/images/gallery/2.jpg" alt="Gallery Image 2">
+                    <span class="title">Community Health Support</span>
+                    <img src="images/gallery/2.jpg" alt="Community Health Support">
                 </div>
-    
                 <div class="item">
-                    <span class="title">Image title</span>
-                    <img src="/images/gallery/3.jpg" alt="Gallery Image 3">
+                    <span class="title">Rural School Outreach</span>
+                    <img src="images/gallery/3.jpg" alt="Rural School Outreach">
                 </div>
-    
                 <div class="item">
-                    <span class="title">Image title</span>
-                    <img src="/images/gallery/4.jpg" alt="Gallery Image 4">
+                    <span class="title">Clean Water Access</span>
+                    <img src="images/gallery/4.jpg" alt="Clean Water Access">
                 </div>
-    
                 <div class="item">
-                    <span class="title">Image title</span>
-                    <img src="/images/gallery/5.jpg" alt="Gallery Image 5">
+                    <span class="title">Youth Volunteer Camp</span>
+                    <img src="images/gallery/5.jpg" alt="Youth Volunteer Camp">
                 </div>
-    
                 <div class="item">
-                    <span class="title">Image title</span>
-                    <img src="/images/gallery/6.jpg" alt="Gallery Image 6">
+                    <span class="title">Nutrition &amp; Meal Care</span>
+                    <img src="images/gallery/6.jpg" alt="Nutrition & Meal Care">
                 </div>
-    
                 <div class="item">
-                    <span class="title">Image title</span>
-                    <img src="/images/gallery/7.jpg" alt="Gallery Image 7">
+                    <span class="title">Women Empowerment Hub</span>
+                    <img src="images/gallery/7.jpg" alt="Women Empowerment Hub">
                 </div>
-    
                 <div class="item">
-                    <span class="title">Image title</span>
-                    <img src="/images/gallery/8.jpg" alt="Gallery Image 8">
+                    <span class="title">Community Unity Drive</span>
+                    <img src="images/gallery/8.jpg" alt="Community Unity Drive">
                 </div>
             </div>
         </div>
     </section>
-    
+
     <!-- Lightbox -->
     <div id="lightbox" class="lightbox">
         <span class="close">&times;</span>
         <img id="lightbox-img" src="" alt="Expanded Image">
     </div>
-    
-    <!-- Internal JavaScript for Lightbox -->
-    <script>
-        document.addEventListener("DOMContentLoaded", function () {
-            const images = document.querySelectorAll(".galleryContainer .item img"); // Fixed class name
-            const lightbox = document.getElementById("lightbox");
-            const lightboxImg = document.getElementById("lightbox-img");
-            const closeBtn = document.querySelector(".lightbox .close");
-    
-            images.forEach(image => {
-                image.addEventListener("click", function () {
-                    console.log("Image clicked:", this.src); // Debugging log
-                    lightboxImg.src = this.src;
-                    lightbox.classList.add("active");
-                });
-            });
-    
-            closeBtn.addEventListener("click", function () {
-                lightbox.classList.remove("active");
-            });
-    
-            lightbox.addEventListener("click", function (event) {
-                if (event.target !== lightboxImg) {
-                    lightbox.classList.remove("active");
-                }
-            });
-        });
-    </script>
-   <footer>
-    <div class="footer-content">
-        <div class="footer-about">
-            <h3>Life Care Foundation</h3>
-            <p>We are a non-profit organization dedicated to improving lives and creating sustainable change across India.</p>
-            <div class="social-icons">
-                <a href="#" style="color: white; font-size: 22px; margin-right: 15px; transition: color 0.3s ease-in-out;" 
-                   onmouseover="this.style.color='#d43c18'" onmouseout="this.style.color='white'">
-                    <i class="fab fa-facebook"></i>
-                </a>
-                <a href="#" style="color: white; font-size: 22px; margin-right: 15px; transition: color 0.3s ease-in-out;" 
-                   onmouseover="this.style.color='#d43c18'" onmouseout="this.style.color='white'">
-                    <i class="fab fa-twitter"></i>
-                </a>
-                <a href="#" style="color: white; font-size: 22px; margin-right: 15px; transition: color 0.3s ease-in-out;" 
-                   onmouseover="this.style.color='#d43c18'" onmouseout="this.style.color='white'">
-                    <i class="fab fa-instagram"></i>
-                </a>
-                <a href="#" style="color: white; font-size: 22px; transition: color 0.3s ease-in-out;" 
-                   onmouseover="this.style.color='#d43c18'" onmouseout="this.style.color='white'">
-                    <i class="fab fa-linkedin"></i>
-                </a>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-about">
+                <h3>Life Care Foundation</h3>
+                <p>We are a non-profit organization dedicated to improving lives and creating sustainable change across India.</p>
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="About us.html">About Us</a></li>
+                    <li><a href="features.html">Features</a></li>
+                    <li><a href="news.html">News</a></li>
+                    <li><a href="volunteeringpage.html">Get Involved</a></li>
+                    <li><a href="donationpage.html">Donate Now</a></li>
+                    <li><a href="contact us.html">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-useful-links">
+                <h3>Useful Links</h3>
+                <ul>
+                    <li><a href="Terms of use.html">Terms of Use</a></li>
+                    <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                    <li><a href="FAQS.html">FAQs</a></li>
+                    <li><a href="admin-login.html">Admin Login</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h3>Contact Us</h3>
+                <p><i class="fas fa-map-marker-alt"></i> New Panvel, Navi Mumbai, India</p>
+                <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+                <p><i class="fas fa-envelope"></i> info@lifecare_fdn.org</p>
+            </div>
+
+            <div class="footer-newsletter">
+                <h3>Subscribe to Our Newsletter</h3>
+                <form action="subscription-success.html" method="get">
+                    <input type="email" name="email" placeholder="Enter your email" required>
+                    <button type="submit">Subscribe</button>
+                </form>
             </div>
         </div>
 
-        <div class="footer-links">
-            <h3>Quick Links</h3>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="aboutus.html">About Us</a></li>
-                <li><a href="news.html">News</a></li>
-                <li><a href="volunteeringpage.html">Get Involved</a></li>
-                <li><a href="contact us.html">Contact Us</a></li>
-            </ul>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Life Care Foundation. All Rights Reserved.</p>
         </div>
+    </footer>
 
-        <div class="footer-useful-links">
-            <h3>Useful Links</h3>
-            <ul>
-                <li><a href="Terms of use.html">Terms of Use</a></li>
-                <li><a href="privacy-policy.html">Privacy Policy</a></li>
-                <li><a href="FAQS.html">FAQs</a></li>
-            </ul>
-        </div>
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.js"></script>
+    <script>
+        // Mobile Nav Toggle & Sticky Header
+        document.getElementById("menuToggle").addEventListener("click", () => {
+            document.getElementById("mainNav").classList.toggle("open");
+        });
 
-        <div class="footer-contact">
-            <h3>Contact Us</h3>
-            <p>
-                <i class="fas fa-map-marker-alt" style="color: #ff5252; margin-right: 10px;"></i> 123 NGO Street, Mumbai, India
-            </p>
-            <p>
-                <i class="fas fa-phone" style="color: #ff5252; margin-right: 10px;"></i> +91 98765 43210
-            </p>
-            <p>
-                <i class="fas fa-envelope" style="color: #ff5252; margin-right: 10px;"></i> info@lifecare_fdn.org
-            </p>
-        </div>
+        window.addEventListener("scroll", () => {
+            const header = document.getElementById("mainHeader");
+            header.classList.toggle("scrolled", window.scrollY > 30);
+        });
 
-        <div class="footer-newsletter">
-            <h3>Subscribe to Our Newsletter</h3>
-            <form action="subscription-success.html" method="get">
-                <input type="email" name="email" placeholder="Enter your email" required>
-                <button type="submit">Subscribe</button>
-            </form>
-        </div>
-    </div>
+        // Restored GSAP Logo Entrance, Float & Hover Rotation
+        document.addEventListener("DOMContentLoaded", function () {
+            const logoImg = document.querySelector(".logo img");
+            if (typeof gsap !== "undefined" && logoImg) {
+                gsap.from(logoImg, {
+                    opacity: 0,
+                    scale: 0.75,
+                    rotate: -18,
+                    duration: 1.2,
+                    ease: "power2.out"
+                });
 
-    <div class="footer-bottom">
-        <p>&copy; 2025 Life Care Foundation. All Rights Reserved.</p>
-    </div>
-</footer>
+                gsap.to(logoImg, {
+                    y: 5,
+                    repeat: -1,
+                    yoyo: true,
+                    duration: 2,
+                    ease: "sine.inOut"
+                });
 
-    </body>
+                logoImg.addEventListener("mouseenter", function () {
+                    gsap.to(this, { rotate: 12, scale: 1.06, duration: 0.3, ease: "power2.out" });
+                });
+
+                logoImg.addEventListener("mouseleave", function () {
+                    gsap.to(this, { rotate: 0, scale: 1, duration: 0.3, ease: "power2.out" });
+                });
+            }
+        });
+
+        // Hero Slide Text Animation Helper
+        function animateHeroSlideText(swiperInstance) {
+            if (typeof gsap === "undefined") return;
+            const activeSlide = swiperInstance.slides[swiperInstance.activeIndex];
+            if (!activeSlide) return;
+            const eyebrow = activeSlide.querySelector(".hero-eyebrow");
+            const heading = activeSlide.querySelector("h1");
+            const para = activeSlide.querySelector("p");
+            const cta = activeSlide.querySelector("a");
+
+            const targets = [eyebrow, heading, para, cta].filter(Boolean);
+            gsap.killTweensOf(targets);
+            gsap.fromTo(
+                targets,
+                { opacity: 0, y: 28 },
+                {
+                    opacity: 1,
+                    y: 0,
+                    duration: 0.75,
+                    stagger: 0.13,
+                    ease: "power3.out"
+                }
+            );
+        }
+
+        // Hero Slider
+        const heroSwiper = new Swiper('.hero-swiper', {
+            loop: true,
+            speed: 800,
+            autoplay: {
+                delay: 4500,
+                disableOnInteraction: false,
+                pauseOnMouseEnter: true,
+            },
+            pagination: {
+                el: '.hero-pagination',
+                clickable: true,
+            },
+            navigation: {
+                nextEl: '.hero-next',
+                prevEl: '.hero-prev',
+            },
+            effect: 'fade',
+            fadeEffect: {
+                crossFade: true,
+            },
+            on: {
+                init: function () {
+                    animateHeroSlideText(this);
+                },
+                slideChangeTransitionStart: function () {
+                    animateHeroSlideText(this);
+                }
+            }
+        });
+
+        // Programs Slider (Smooth infinite rotation + matching arrows)
+        const programsSwiper = new Swiper('.programs-slider', {
+            slidesPerView: 1,
+            spaceBetween: 22,
+            loop: true,
+            speed: 750,
+            grabCursor: true,
+            autoplay: {
+                delay: 3200,
+                disableOnInteraction: false,
+                pauseOnMouseEnter: true,
+            },
+            navigation: {
+                nextEl: '.programs-next',
+                prevEl: '.programs-prev',
+            },
+            pagination: {
+                el: '.programs-pagination',
+                clickable: true,
+            },
+            breakpoints: {
+                580: { slidesPerView: 2 },
+                920: { slidesPerView: 3 },
+                1180: { slidesPerView: 4 }
+            }
+        });
+
+        // Progress Bars & Currency Formatting
+        document.querySelectorAll('.progress-bar').forEach(bar => {
+            const raised = parseInt(bar.getAttribute("data-raised"), 10);
+            const goal = parseInt(bar.getAttribute("data-goal"), 10);
+            const percentage = Math.min(100, Math.round((raised / goal) * 100));
+            bar.style.width = percentage + "%";
+
+            const card = bar.closest(".box");
+            const textEl = card.querySelector(".progress-text");
+            if (textEl) textEl.textContent = percentage + "% Raised";
+
+            const fundEl = card.querySelector(".fund-raised");
+            if (fundEl) fundEl.textContent = "₹" + raised.toLocaleString("en-IN");
+        });
+
+        // Event Countdowns
+        function updateCountdowns() {
+            const timers = document.querySelectorAll(".event-timer");
+            const now = Date.now();
+            timers.forEach(timer => {
+                const eventTime = new Date(timer.getAttribute("data-date")).getTime();
+                const diff = eventTime - now;
+                if (diff <= 0) {
+                    timer.innerHTML = "<div class='time-box' style='grid-column:span 4'><span>Happening Now</span></div>";
+                    return;
+                }
+                const d = Math.floor(diff / (1000 * 60 * 60 * 24));
+                const h = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const m = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+                const s = Math.floor((diff % (1000 * 60)) / 1000);
+
+                timer.querySelector(".days").textContent = String(d).padStart(2, "0");
+                timer.querySelector(".hours").textContent = String(h).padStart(2, "0");
+                timer.querySelector(".minutes").textContent = String(m).padStart(2, "0");
+                timer.querySelector(".seconds").textContent = String(s).padStart(2, "0");
+            });
+        }
+        updateCountdowns();
+        setInterval(updateCountdowns, 1000);
+
+        // Lightbox
+        document.addEventListener("DOMContentLoaded", () => {
+            const images = document.querySelectorAll(".galleryContainer .item img");
+            const lightbox = document.getElementById("lightbox");
+            const lightboxImg = document.getElementById("lightbox-img");
+            const closeBtn = document.querySelector(".lightbox .close");
+
+            images.forEach(img => {
+                img.addEventListener("click", () => {
+                    lightboxImg.src = img.src;
+                    lightboxImg.alt = img.alt;
+                    lightbox.classList.add("active");
+                });
+            });
+
+            closeBtn.addEventListener("click", () => lightbox.classList.remove("active"));
+            lightbox.addEventListener("click", (e) => {
+                if (e.target !== lightboxImg) lightbox.classList.remove("active");
+            });
+        });
+    </script>
+</body>
 </html>
